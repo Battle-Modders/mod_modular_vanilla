@@ -18,6 +18,7 @@
 	// the hook on setImpaleInfo.
 	q.onUse = @(__original) { function onUse( _user, _targetTile )
 	{
+		this.m.IsSecondAttack = false;
 		local ret = __original(_user, _targetTile);
 		this.resetField("Name");
 		return ret;
