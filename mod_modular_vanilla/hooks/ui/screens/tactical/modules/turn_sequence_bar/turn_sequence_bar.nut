@@ -44,6 +44,22 @@
 			return __original(_entityId);
 		}}.onEntityEntersFirstSlot;
 
+		// VanillaFix: Vanilla `actor.onMovementFinish` overwrites the `IsVisibleForEntity` of tiles with the vision of the
+		// moving actor and then restores it for the active entity. But `getActiveEntity()` returns null while the turn
+		// sequence bar is locked during a turn change. So an actor moved at that time, e.g. pushed off a corpse which is
+		// resurrecting at the start of a round, leaves the active entity with wrong visibility, causing "Invalid target!"
+		// even against adjacent enemies. We fix this by updating the visibility again once the bar is unlocked.
+		q.onEntityEnteredFirstSlotFully = @(__original) { function onEntityEnteredFirstSlotFully( _entityId )
+		{
+			__original(_entityId);
+
+			local activeEntity = this.getActiveEntity();
+			if (activeEntity != null && activeEntity.isPlacedOnMap())
+			{
+				activeEntity.updateVisibilityForFaction();
+			}
+		}}.onEntityEnteredFirstSlotFully;
+
 		q.initNextRound = @(__original) { function initNextRound()
 		{
 			local tp = this.m.TurnPosition;
