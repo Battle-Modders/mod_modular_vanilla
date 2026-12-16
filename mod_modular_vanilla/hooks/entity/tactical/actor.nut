@@ -1039,4 +1039,10 @@
 
 		return true;
 	}}.checkMorale;
+
+	q.updateVisibility = @(__native) { function updateVisibility( _tile, _vision, _faction )
+	{
+		__native(_tile, _vision, _faction);
+		::Tactical.TurnSequenceBar.m.__MV_CurrentVisibilityActorID = this.getID();
+	}}.updateVisibility;
 });

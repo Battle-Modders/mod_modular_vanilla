@@ -1,6 +1,8 @@
 ::ModularVanilla.QueueBucket.VeryLate.push(function() {
 	::ModularVanilla.MH.hook("scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar", function(q) {
 		q.m.__MV_FirstSlotEntityID <- null;
+		q.m.__MV_CurrentVisibilityActorID <- null;
+
 		q.create = @(__original) function()
 		{
 			__original();
@@ -55,7 +57,7 @@
 			__original(_entityId);
 
 			local activeEntity = this.getActiveEntity();
-			if (activeEntity != null && activeEntity.isPlacedOnMap())
+			if (activeEntity != null && activeEntity.getID() != this.m.__MV_CurrentVisibilityActorID && activeEntity.isPlacedOnMap())
 			{
 				activeEntity.updateVisibilityForFaction();
 			}
