@@ -44,7 +44,8 @@
 			return __original(_entityId);
 		}}.onEntityEntersFirstSlot;
 
-		// VanillaFix: Vanilla `actor.onMovementFinish` overwrites the `IsVisibleForEntity` of tiles with the vision of the
+		// VanillaFix: https://steamcommunity.com/app/365360/discussions/1/572683616243503771/
+		// Vanilla `actor.onMovementFinish` overwrites the `IsVisibleForEntity` of tiles with the vision of the
 		// moving actor and then restores it for the active entity. But `getActiveEntity()` returns null while the turn
 		// sequence bar is locked during a turn change. So an actor moved at that time, e.g. pushed off a corpse which is
 		// resurrecting at the start of a round, leaves the active entity with wrong visibility, causing "Invalid target!"
