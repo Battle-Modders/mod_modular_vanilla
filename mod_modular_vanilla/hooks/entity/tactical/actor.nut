@@ -1040,6 +1040,11 @@
 		return true;
 	}}.checkMorale;
 
+	// Part of VanillaFix: https://steamcommunity.com/app/365360/discussions/1/572683616243503771/
+	// The actual fix is in turn_sequence_bar.onEntityEntersFirstSlotFully.
+	// Store the ID of the actor for whom `updateVisibility` was last called.
+	// This is used to optimize our fix in `onEntityEntersFirstSlotFully` so visibility
+	// is only re-calculated for the active entity if it was robbed by some other actor.
 	q.updateVisibility = @(__native) { function updateVisibility( _tile, _vision, _faction )
 	{
 		__native(_tile, _vision, _faction);

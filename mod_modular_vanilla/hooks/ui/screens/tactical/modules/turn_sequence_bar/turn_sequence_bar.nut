@@ -1,6 +1,9 @@
 ::ModularVanilla.QueueBucket.VeryLate.push(function() {
 	::ModularVanilla.MH.hook("scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar", function(q) {
 		q.m.__MV_FirstSlotEntityID <- null;
+		// Stores the ID of the actor for whom `updateVisibility` was last called.
+		// This is used to optimize our fix in `onEntityEntersFirstSlotFully` so visibility
+		// is only re-calculated for the active entity if it was robbed by some other actor.
 		q.m.__MV_CurrentVisibilityActorID <- null;
 
 		q.create = @(__original) function()
