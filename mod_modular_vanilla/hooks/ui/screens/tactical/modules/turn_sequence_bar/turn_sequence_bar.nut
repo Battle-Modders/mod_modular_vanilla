@@ -98,7 +98,6 @@
 			{
 				this.m.__MV_FirstSlotEntityID = null;
 			}
-			__original();
 		}}.initNextTurnBecauseOfWait;
 
 		// MV: Changed
