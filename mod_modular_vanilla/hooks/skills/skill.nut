@@ -556,7 +556,10 @@
 
 		local isHit = attackInfo.Roll <= attackInfo.ChanceToHit;
 
-		if (isHit && this.Math.rand(1, 100) <= _targetEntity.getCurrentProperties().RerollDefenseChance)
+		// MV: Changed
+		// Vanilla uses CurrentProperties here but we use defenderProperties
+		// This allows skills to modify RerollDefenseChance during onBeingAttacked
+		if (isHit && this.Math.rand(1, 100) <= defenderProperties.RerollDefenseChance)
 		{
 			attackInfo.Roll = ::Math.rand(1, 100);
 			isHit = attackInfo.Roll <= attackInfo.ChanceToHit;
