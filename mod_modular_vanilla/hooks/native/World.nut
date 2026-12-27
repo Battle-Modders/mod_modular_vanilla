@@ -6,8 +6,9 @@ local function worldEntitySpawnedCallback( _entity )
 // We schedule the event so that everything that happens to the entity directly after it is spawned is done
 // before the event e.g. setting its faction, adding troops or calling `location.onSpawned` which adds named loot.
 // This is also necessary because during New Campaign, world entities are spawned before the Origin is loaded.
-// Using TimeUnit.Virtual here doesn't work during New Campaign when world is being
-// generated, but works after that normally. TimeUnit.Real works in both situations - no idea why.
+// We use TimeUnit.Real because virtual time stands still while the world is paused, and New Campaign generates
+// the world while paused. A TimeUnit.Virtual event would only fire once the player unpauses, and would be lost if
+// the game is saved and loaded before that (vanilla calls ::Time.clearEvents() on load).
 local function scheduleWorldEntitySpawned( _entity )
 {
 	::Time.scheduleEvent(::TimeUnit.Real, 1, worldEntitySpawnedCallback, _entity);
