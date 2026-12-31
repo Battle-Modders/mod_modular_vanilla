@@ -211,6 +211,7 @@ addTest("kept while the path stays selected", true, function() {
 	state.m.WasInCameraMovementMode = false;
 	::BBTest.assertEq(::Const.Tactical.ActionState.ComputePath, state.m.CurrentActionState);
 	::BBTest.assert(bro.isPreviewing() && bro.getPreviewMovement() != null, "preview lost by moving the camera");
+	::BBTest.assert(bro.getSkills().m.IsPreviewing, "MSU's preview lost by moving the camera");
 
 	// Vanilla rejects the click on another tile and keeps the path, e.g. when rooted or when the tile is undiscovered
 	bro.getCurrentProperties().IsRooted = true;
@@ -219,6 +220,7 @@ addTest("kept while the path stays selected", true, function() {
 	::BBTest.assertEq(other.ID, state.m.LastTileSelected.ID);
 	::BBTest.assertEq(::Const.Tactical.ActionState.ComputePath, state.m.CurrentActionState);
 	::BBTest.assertEq(near.ID, bro.getPreviewMovement().Destination.ID);
+	::BBTest.assert(bro.getSkills().m.IsPreviewing, "MSU's preview lost by a rejected click");
 
 	// Another tile. Vanilla treats a second click on the rejected tile as the confirmation of the old path,
 	// so we have to click the first tile again in between.

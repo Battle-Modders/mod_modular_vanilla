@@ -82,6 +82,11 @@
 			{
 				// The path may no longer be affordable, e.g. after swapping an item with a keybind mod
 				this.MV_updatePreviewMovement(_activeEntity);
+				if (_activeEntity.isPreviewing())
+				{
+					// Compatibility patch for MSU affordability preview system: MSU's hook on this function always sets this to false
+					_activeEntity.getSkills().m.IsPreviewing = true;
+				}
 			}
 
 			return ret;
