@@ -90,10 +90,31 @@
 	}}.getPreviewSkill;
 
 	// MV: Added
+	// The movement along the path that the player has selected, or null. It is the table returned by the navigator's
+	// getCostForPath (e.g. End = the last tile that is affordable now, Tiles = the number of tiles until there) plus:
+	// - Start: the tile of the actor when the path was selected.
+	// - Destination: the last tile of the path i.e. the one clicked by the player. Is further away than End if the
+	//   actor can't afford the whole path.
+	// Note: When not even a single step is affordable, this returns the movement (with Tiles = 0) but isPreviewing()
+	// is false because no action is possible whose costs could be previewed.
 	q.getPreviewMovement <- { function getPreviewMovement()
 	{
 		return this.m.MV_PreviewMovement;
 	}}.getPreviewMovement;
+
+	// MV: Added
+	// Sets the preview movement to the movement along the current path of the navigator, see getPreviewMovement
+	q.MV_setPreviewMovementFromPath <- { function MV_setPreviewMovementFromPath()
+	{
+		local navigator = ::Tactical.getNavigator();
+		local settings = navigator.getLastSettings();
+		// With enough Action Points and Fatigue for any path the End is the last tile of the path
+		local destination = navigator.getCostForPath(this, settings, 9999, 9999).End;
+		local movement = navigator.getCostForPath(this, settings, this.getActionPoints(), this.getFatigueMax() - this.getFatigue());
+		movement.Start <- this.getTile();
+		movement.Destination <- destination;
+		this.m.MV_PreviewMovement = movement;
+	}}.MV_setPreviewMovementFromPath;
 
 	// MV: Added
 	q.getCostsPreview <- { function getCostsPreview()
