@@ -157,6 +157,25 @@ addTest("no affordable step", true, function() {
 	::BBTest.assert(bro.getPreviewMovement() == null, "preview movement left after cancelling");
 });
 
+// Vanilla still shows the costs then, but isPreviewing() is always false
+addTest("no affordable step without ExpandedSkillTooltips", false, function() {
+	yield waitForBro();
+	local bro = ::BBTest.getActiveEntity();
+	local near = findTile(bro, 1), far = findTile(bro, 4);
+	::BBTest.assert(near != null && far != null, "no tiles found");
+
+	click(bro, near);
+	::BBTest.assert(::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview != null, "no costs of an affordable movement");
+	::BBTest.assertEq(near.ID, bro.getPreviewMovement().Destination.ID);
+
+	bro.setActionPoints(0);
+	click(bro, far);
+	::BBTest.assert(::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview == null, "costs of the previous path left");
+	::BBTest.assertEq(0, bro.getPreviewMovement().Tiles);
+	::BBTest.assertEq(far.ID, bro.getPreviewMovement().Destination.ID);
+	cancel(bro);
+});
+
 addTest("kept while the path stays selected", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();

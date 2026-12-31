@@ -49,7 +49,7 @@
 			if (this.m.CurrentActionState == ::Const.Tactical.ActionState.ComputePath && ::Tactical.getNavigator().HasValidPath)
 			{
 				_activeEntity.MV_setPreviewMovementFromPath();
-				if (_activeEntity.getPreviewMovement().Tiles == 0 && _activeEntity.isPreviewing())
+				if (_activeEntity.getPreviewMovement().Tiles == 0 && ::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview != null)
 				{
 					// The costs are still those of the previously selected path
 					::Tactical.TurnSequenceBar.resetActiveEntityCostsPreview();
