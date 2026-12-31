@@ -13,7 +13,9 @@
 	// certain skills e.g. fire_handgonne_skill to set the MaxRange of the skill to that of the item.
 	q.onItemSet = @(__original) { function onItemSet()
 	{
-		if (this.getItem().getBlockedSlotType() != null)
+		// Only replace the default cost, so that a cost set by the weapon is kept. We get the default from a new
+		// instance because the weapon has already adjusted this one, and mods may change the default in `create`.
+		if (this.getItem().getBlockedSlotType() != null && this.m.ActionPointCost == ::new(::IO.scriptFilenameByHash(this.ClassNameHash)).m.ActionPointCost)
 		{
 			this.m.ActionPointCost = 6;
 		}
