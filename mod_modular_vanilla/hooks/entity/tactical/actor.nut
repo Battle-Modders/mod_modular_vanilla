@@ -96,7 +96,9 @@
 	// - Destination: the last tile of the path i.e. the one clicked by the player. Is further away than End if the
 	//   actor can't afford the whole path.
 	// Note: When not even a single step is affordable, this returns the movement (with Tiles = 0) but isPreviewing()
-	// is false because no action is possible whose costs could be previewed.
+	// is false because no action is possible whose costs could be previewed. During the update by
+	// skill_container.MV_doPreviewUpdate it is true, as for every other path.
+	// isPreviewing() is also false outside of such an update when MSU's setting ExpandedSkillTooltips is off.
 	q.getPreviewMovement <- { function getPreviewMovement()
 	{
 		return this.m.MV_PreviewMovement;
