@@ -37,6 +37,23 @@
 
 ::ModularVanilla.QueueBucket.VeryLate.push(function() {
 	::ModularVanilla.MH.hook("scripts/states/tactical_state", function(q) {
+		// MV: Added
+		// part of affordability preview system
+		// Sets the preview movement of _activeEntity to the selected path. Does nothing if no path is selected.
+		q.MV_updatePreviewMovement <- { function MV_updatePreviewMovement( _activeEntity )
+		{
+			if (this.m.CurrentActionState != ::Const.Tactical.ActionState.ComputePath || !::Tactical.getNavigator().HasValidPath)
+				return;
+
+			_activeEntity.MV_setPreviewMovementFromPath();
+			if (_activeEntity.getPreviewMovement().Tiles == 0 && ::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview != null)
+			{
+				// The costs are still those of the previously selected path, or from when this path was affordable
+				::Tactical.TurnSequenceBar.resetActiveEntityCostsPreview();
+				_activeEntity.MV_setPreviewMovementFromPath();
+			}
+		}}.MV_updatePreviewMovement;
+
 		// MV: Changed
 		// part of affordability preview system
 		// Vanilla only previews the costs of a path when at least one step is affordable. We set the preview movement for
@@ -45,18 +62,8 @@
 		{
 			local ret = __original(_activeEntity, _mouseEvent);
 
-			// Also true if vanilla has rejected the clicked tile (e.g. it is undiscovered) and kept the previous path
-			if (this.m.CurrentActionState == ::Const.Tactical.ActionState.ComputePath && ::Tactical.getNavigator().HasValidPath)
-			{
-				_activeEntity.MV_setPreviewMovementFromPath();
-				if (_activeEntity.getPreviewMovement().Tiles == 0 && ::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview != null)
-				{
-					// The costs are still those of the previously selected path
-					::Tactical.TurnSequenceBar.resetActiveEntityCostsPreview();
-					_activeEntity.MV_setPreviewMovementFromPath();
-				}
-			}
-
+			// A path is also selected if vanilla has rejected the clicked tile (e.g. it is undiscovered) and kept the previous path
+			this.MV_updatePreviewMovement(_activeEntity);
 			return ret;
 		}}.computeEntityPath;
 
@@ -70,6 +77,11 @@
 			if (this.m.CurrentActionState == ::Const.Tactical.ActionState.TravelPath)
 			{
 				_activeEntity.resetPreview();
+			}
+			else
+			{
+				// The path may no longer be affordable, e.g. after swapping an item with a keybind mod
+				this.MV_updatePreviewMovement(_activeEntity);
 			}
 
 			return ret;

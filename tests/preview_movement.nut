@@ -176,6 +176,25 @@ addTest("no affordable step without ExpandedSkillTooltips", false, function() {
 	cancel(bro);
 });
 
+addTest("path no longer affordable when confirming it", true, function() {
+	yield waitForBro();
+	local bro = ::BBTest.getActiveEntity();
+	local near = findTile(bro, 1);
+	::BBTest.assert(near != null, "no tile found");
+
+	click(bro, near);
+	::BBTest.assert(bro.isPreviewing(), "not previewing an affordable movement");
+
+	bro.setActionPoints(0);
+	click(bro, near);
+	::BBTest.assertEq(::Const.Tactical.ActionState.ComputePath, ::Tactical.State.m.CurrentActionState);
+	::BBTest.assertEq(0, bro.getPreviewMovement().Tiles);
+	::BBTest.assertEq(near.ID, bro.getPreviewMovement().Destination.ID);
+	::BBTest.assert(!bro.isPreviewing(), "isPreviewing without an affordable step");
+	::BBTest.assert(::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview == null, "outdated costs left");
+	cancel(bro);
+});
+
 addTest("kept while the path stays selected", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();
