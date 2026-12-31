@@ -1,6 +1,47 @@
 // The preview movement (actor.getPreviewMovement) while the player has a path selected
 
-local tactical = { Phase = ::BBTest.Phase.Tactical, FreshBattle = true };
+// Adds a tactical test that runs with MSU's setting ExpandedSkillTooltips on or off. Costs are only previewed by MV,
+// i.e. actor.isPreviewing() can only be true, when it is on. MSU's default is off.
+// The test is skipped if a mod has locked the setting to the other value (Reforged requires it to be on).
+local function addTest( _name, _isExpandedSkillTooltips, _fn )
+{
+	::BBTest.add("preview movement: " + _name, function() {
+		local setting = ::getModSetting("mod_msu", "ExpandedSkillTooltips");
+		local oldValue = setting.getValue();
+		if (oldValue != _isExpandedSkillTooltips)
+		{
+			if (setting.isLocked())
+			{
+				::logInfo("skipped: ExpandedSkillTooltips is locked");
+				return;
+			}
+			setting.set(_isExpandedSkillTooltips, false, false);
+		}
+
+		// Resumed here instead of yielding the generator to the runner, so that the setting is also restored when an assert fails
+		local test = _fn();
+		while (true)
+		{
+			local wait;
+			try
+			{
+				wait = resume test;
+			}
+			catch (error)
+			{
+				if (setting.getValue() != oldValue)
+					setting.set(oldValue, false, false);
+				throw error;
+			}
+			if (test.getstatus() == "dead")
+				break;
+			yield wait;
+		}
+
+		if (setting.getValue() != oldValue)
+			setting.set(oldValue, false, false);
+	}, { Phase = ::BBTest.Phase.Tactical, FreshBattle = true });
+}
 
 // A mouse event whose position is on _tile, or null if the tile isn't on the screen
 local function getMouseEvent( _tile )
@@ -61,7 +102,7 @@ local function cancel( _bro )
 		::Tactical.State.cancelEntityPath(_bro);
 }
 
-::BBTest.add("preview movement: start, end and destination", function() {
+addTest("start, end and destination", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();
 	local near = findTile(bro, 1), far = findTile(bro, 6);
@@ -85,9 +126,9 @@ local function cancel( _bro )
 
 	cancel(bro);
 	::BBTest.assert(bro.getPreviewMovement() == null && !bro.isPreviewing(), "preview left after cancelling");
-}, tactical);
+});
 
-::BBTest.add("preview movement: no affordable step", function() {
+addTest("no affordable step", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();
 	local near = findTile(bro, 1), far = findTile(bro, 4);
@@ -114,9 +155,9 @@ local function cancel( _bro )
 
 	cancel(bro);
 	::BBTest.assert(bro.getPreviewMovement() == null, "preview movement left after cancelling");
-}, tactical);
+});
 
-::BBTest.add("preview movement: kept while the path stays selected", function() {
+addTest("kept while the path stays selected", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();
 	local near = findTile(bro, 1);
@@ -155,9 +196,9 @@ local function cancel( _bro )
 	::BBTest.assertEq(::Const.Tactical.ActionState.TravelPath, state.m.CurrentActionState);
 	::BBTest.assert(bro.getPreviewMovement() == null && !bro.isPreviewing(), "preview left when moving");
 	yield ::BBTest.waitUntil(@(c) c.Bro.getTile().ID == c.Tile.ID && !::Tactical.getNavigator().IsTravelling, 10000, "the movement to end", { Bro = bro, Tile = other });
-}, tactical);
+});
 
-::BBTest.add("preview movement: MV_runWithoutPreviewMovement", function() {
+addTest("MV_runWithoutPreviewMovement", true, function() {
 	yield waitForBro();
 	local bro = ::BBTest.getActiveEntity();
 	local near = findTile(bro, 1);
@@ -172,4 +213,4 @@ local function cancel( _bro )
 	::BBTest.assertEq(3, inside.Sum);
 	::BBTest.assert(bro.getPreviewMovement() == movement && bro.isPreviewing(), "preview movement not restored");
 	cancel(bro);
-}, tactical);
+});
