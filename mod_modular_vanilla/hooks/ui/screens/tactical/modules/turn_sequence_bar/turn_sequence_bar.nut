@@ -123,7 +123,7 @@
 			}
 			else
 			{
-				activeEntity.m.MV_PreviewMovement = ::Tactical.getNavigator().getCostForPath(activeEntity, ::Tactical.getNavigator().getLastSettings(), activeEntity.getActionPoints(), activeEntity.getFatigueMax() - activeEntity.getFatigue());
+				activeEntity.MV_setPreviewMovementFromPath();
 			}
 
 			activeEntity.m.MV_CostsPreview = _costsPreview;

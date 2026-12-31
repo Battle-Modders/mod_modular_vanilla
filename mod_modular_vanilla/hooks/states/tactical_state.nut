@@ -37,12 +37,59 @@
 
 ::ModularVanilla.QueueBucket.VeryLate.push(function() {
 	::ModularVanilla.MH.hook("scripts/states/tactical_state", function(q) {
+		// MV: Added
+		// part of affordability preview system
+		// Sets the preview movement of _activeEntity to the selected path. Does nothing if no path is selected.
+		q.MV_updatePreviewMovement <- { function MV_updatePreviewMovement( _activeEntity )
+		{
+			if (this.m.CurrentActionState != ::Const.Tactical.ActionState.ComputePath || !::Tactical.getNavigator().HasValidPath)
+				return;
+
+			_activeEntity.MV_setPreviewMovementFromPath();
+			if (_activeEntity.getPreviewMovement().Tiles == 0 && ::Tactical.TurnSequenceBar.m.ActiveEntityCostsPreview != null)
+			{
+				// The costs are still those of the previously selected path, or from when this path was affordable
+				::Tactical.TurnSequenceBar.resetActiveEntityCostsPreview();
+				_activeEntity.MV_setPreviewMovementFromPath();
+			}
+		}}.MV_updatePreviewMovement;
+
+		// MV: Changed
+		// part of affordability preview system
+		// Vanilla only previews the costs of a path when at least one step is affordable. We set the preview movement for
+		// every selected path, so that skills and mods know about it.
+		q.computeEntityPath = @(__original) { function computeEntityPath( _activeEntity, _mouseEvent )
+		{
+			local ret = __original(_activeEntity, _mouseEvent);
+
+			// A path is also selected if vanilla has rejected the clicked tile (e.g. it is undiscovered) and kept the previous path
+			this.MV_updatePreviewMovement(_activeEntity);
+			return ret;
+		}}.computeEntityPath;
+
 		// MV: Changed
 		// part of affordability preview system
 		q.executeEntityTravel = @(__original) { function executeEntityTravel( _activeEntity, _mouseEvent )
 		{
-			_activeEntity.resetPreview();
-			return __original(_activeEntity, _mouseEvent);
+			local ret = __original(_activeEntity, _mouseEvent);
+
+			// Vanilla also calls this function when the path stays selected, e.g. after moving the camera by dragging
+			if (this.m.CurrentActionState == ::Const.Tactical.ActionState.TravelPath)
+			{
+				_activeEntity.resetPreview();
+			}
+			else
+			{
+				// The path may no longer be affordable, e.g. after swapping an item with a keybind mod
+				this.MV_updatePreviewMovement(_activeEntity);
+				if (_activeEntity.isPreviewing())
+				{
+					// Compatibility patch for MSU affordability preview system: MSU's hook on this function always sets this to false
+					_activeEntity.getSkills().m.IsPreviewing = true;
+				}
+			}
+
+			return ret;
 		}}.executeEntityTravel;
 
 		// MV: Changed
