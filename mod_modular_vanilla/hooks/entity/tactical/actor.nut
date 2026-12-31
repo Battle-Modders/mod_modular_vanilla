@@ -117,6 +117,28 @@
 	}}.MV_setPreviewMovementFromPath;
 
 	// MV: Added
+	// Runs _function without a preview movement and returns its return value. Useful to calculate something for the
+	// current tile of the actor (e.g. a hit-chance) while the player has a path selected, because skills
+	// use the preview movement to return their values for the destination.
+	// _env must be the env with which to call _function.
+	// _function can have arbitrary number of params.
+	// vargv can be passed and they will all be passed to _function.
+	// There is intentionally no equivalent for the preview skill: it doesn't change the position of the actor. Skills
+	// mostly use it for costs during an update, where MV_doPreviewUpdate(false) already ignores it. Others need
+	// isPreviewing() to stay true during a hit-chance calculation.
+	// This is in actor because it only hides a field of the actor, who doesn't have to be the active entity. Unlike
+	// skill_container.MV_runBetweenPreviewUpdates it does no skill updates.
+	q.MV_runWithoutPreviewMovement <- { function MV_runWithoutPreviewMovement( _function, _env, ... )
+	{
+		local movement = this.m.MV_PreviewMovement;
+		this.m.MV_PreviewMovement = null;
+		vargv.insert(0, _env);
+		local ret = _function.acall(vargv);
+		this.m.MV_PreviewMovement = movement;
+		return ret;
+	}}.MV_runWithoutPreviewMovement;
+
+	// MV: Added
 	q.getCostsPreview <- { function getCostsPreview()
 	{
 		return this.m.MV_CostsPreview;

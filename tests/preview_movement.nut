@@ -156,3 +156,20 @@ local function cancel( _bro )
 	::BBTest.assert(bro.getPreviewMovement() == null && !bro.isPreviewing(), "preview left when moving");
 	yield ::BBTest.waitUntil(@(c) c.Bro.getTile().ID == c.Tile.ID && !::Tactical.getNavigator().IsTravelling, 10000, "the movement to end", { Bro = bro, Tile = other });
 }, tactical);
+
+::BBTest.add("preview movement: MV_runWithoutPreviewMovement", function() {
+	yield waitForBro();
+	local bro = ::BBTest.getActiveEntity();
+	local near = findTile(bro, 1);
+	::BBTest.assert(near != null, "no tile found");
+	click(bro, near);
+
+	local movement = bro.getPreviewMovement();
+	local inside = bro.MV_runWithoutPreviewMovement(function( _a, _b ) {
+		return { Movement = this.getPreviewMovement(), IsPreviewing = this.isPreviewing(), Sum = _a + _b };
+	}, bro, 1, 2);
+	::BBTest.assert(inside.Movement == null && !inside.IsPreviewing, "preview movement visible inside the function");
+	::BBTest.assertEq(3, inside.Sum);
+	::BBTest.assert(bro.getPreviewMovement() == movement && bro.isPreviewing(), "preview movement not restored");
+	cancel(bro);
+}, tactical);
