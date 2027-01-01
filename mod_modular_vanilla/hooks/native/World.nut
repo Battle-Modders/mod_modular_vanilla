@@ -1,5 +1,10 @@
 local function worldEntitySpawnedCallback( _entity )
 {
+	// The entity may have died since it was spawned e.g. vanilla kills a new harbor immediately when it can't be built.
+	// Reading the tile of a dead world entity crashes the game.
+	if (!_entity.isAlive())
+		return;
+
 	::World.Assets.getOrigin().MV_onWorldEntitySpawned(_entity);
 }
 

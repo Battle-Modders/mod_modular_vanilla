@@ -263,7 +263,7 @@ Returns a float which is a multiplier used in the `player_party.updateStrength()
 ```squirrel
 <starting_scenario>.MV_onWorldEntitySpawned( _entity )
 ```
-Is called whenever a world entity is spawned via `::World.spawnEntity` and `::World.spawnLocation`.
+Is called whenever a world entity is spawned via `::World.spawnEntity` and `::World.spawnLocation`, except when the entity dies immediately after spawning.
 
 ### MV_onLocationEntered
 ```squirrel
