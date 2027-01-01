@@ -1,0 +1,241 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... MENU_READY
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... COMBAT_READY
+   ... COMBAT_ENDED
+   ... RUN
+   ... STARTING_COMBAT
+   ... RUN
+   ... FACT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... NOTE
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... FACT
+   ... SCREENSHOT
+   screenshot: D:\Modding\BattleBrothers\bb-testing\runs\20261231-203515\screenshots\wolfriders.png
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... DONE
+== Run took 110 s ==
+== Script errors (1, 1 distinct) ==
+-- Errors in mod_modular_vanilla (1 distinct) --
+[20:36:59] Script Error: the index 'getActor' does not exist
+    Function: addSkill -> scripts/items/item.nut : 229
+    Variables: _skill = Table, this = Table
+    Function: addSkill -> scripts/items/weapons/weapon.nut : 269
+    Variables: _skill = Table, this = Table
+    Function: -> msu/hooks/items/weapons/weapon.nut : 30
+    Variables: __original = Function, _skill = Table, this = Table
+    Function: addGenericItemSkill -> scripts/items/item.nut : 237
+    Variables: skill = Table, this = Table
+    Function: onEquip -> scripts/items/weapons/weapon.nut : 294
+    Variables: this = Table
+    Function: onEquip -> scripts/items/weapons/legendary/miasma_flail.nut : 70
+    Variables: this = Table
+    Function: call -> NATIVE : -1
+    Function: -> mod_modular_vanilla/hooks/items/item.nut : 145
+    Variables: __original = Function, baseItemScript = scripts/items/weapons/legendary/miasma_flail_enemy, topParent_onEquip = Function, topParent = weapon, baseItemParents = Array, myParents = Array, baseItem = Table, getParents = Function, this = Table
+    Function: -> test_runner_tests/review_b2.nut : 504
+    Variables: hasMV = True, strip = Function, fact = Function, skillsOf = Function, error = Null, named = Table, plain = Table, b = Table, a = Table, bros = Array, this = Table
+    Function: -> test_runner/runner.nut : 213
+    Variables: result = Null, _onDone = Function, _test = Table, this = Table
+    Function: -> test_runner/runner.nut : 151
+    Variables: test = Table, next = Function, this = Table
+    Function: -> test_runner/tactical.nut : 68
+    Variables: _onReady = Function, this = Table
+    Function: -> test_runner/runner.nut : 326
+    Variables: _state = Table, this = Table
+    Function: -> test_runner/runner.nut : 31
+    Variables: rest = -4950, _fn = Function, _tag = Null, this = Table
+== Test runner (141 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=20 menu=1 world=6 tactical=13
+[BBTEST] PHASE menu
+[BBTEST] RUN review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] FACT G5-11: categories afterwards: Sword, One-Handed
+[BBTEST] PASS review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] FACT A5-2: calls: first visit with an event 0, second visit 1, with a contract callback 0
+[BBTEST] PASS review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] RUN review_b2::A5-4 a trait that is listed twice
+[BBTEST] FACT A5-4: errors 1, the index 'getActor' does not exist
+[BBTEST] NOTE A5-4: after 5 bros
+[BBTEST] PASS review_b2::A5-4 a trait that is listed twice
+[BBTEST] RUN review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] COMBAT_READY map=1334592641
+[BBTEST] COMBAT_ENDED
+[BBTEST] FACT A5-6: onCombatFinished 1, events that ran 0
+[BBTEST] NOTE A5-6: MV_onWorldEntitySpawned calls 0
+[BBTEST] PASS review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] RUN review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] FACT G5-2: order when a settlement is entered: event updateSituations updateRoster updateShop
+[BBTEST] PASS review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] RUN review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] FACT G5-3: event calls 1, alive false, tile not queried, getTile() crashed the game in run b2-mv-1
+[BBTEST] PASS review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] RUN review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] FACT G5-4: first roll with the same seed: list built 82717, list cached 124411, without the getter 124411
+[BBTEST] PASS review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-1 turn start after a round alone in the bar
+[BBTEST] FACT A3-1: entities left in the round 1, in the battle 2, TurnPosition 0
+[BBTEST] FACT A3-1: next round: active is the bro true, turn starts 0, fatigue 40 (was 40), IsTurnStarted false
+[BBTEST] PASS review_b2::A3-1 turn start after a round alone in the bar
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-2 invalid click drops the preview
+[BBTEST] FACT A3-2: setting true: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing true
+[BBTEST] FACT A3-2: setting true: after an invalid click: still selected true, preview AP 9, preview fatigue 0
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] FACT A3-2: setting false: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] FACT A3-2: setting false: after an invalid click: still selected true, preview AP 9, preview fatigue 0
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] PASS review_b2::A3-2 invalid click drops the preview
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-3 costs that the skill bar sees in a preview (MV only)
+[BBTEST] FACT A3-3: cost in the preview 1, normal 4; queries before the function returned 1, costs seen by the skill bar: 1
+[BBTEST] FACT A3-3: tooltip: [i]Costs [b][color=#135213]1 AP[/color][/b] to use and builds up [b][color=#135213]10 Fatigue[/color] after using Slash[/b][/i]
+[BBTEST] PASS review_b2::A3-3 costs that the skill bar sees in a preview (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-4 removing the selected skill
+[BBTEST] FACT A3-4: setting true: action state after the weapon is gone: (null : 0x00000000), selected (null : 0x00000000)
+[BBTEST] FACT A3-4: setting false: action state after the weapon is gone: 2, selected actives.slash
+[BBTEST] PASS review_b2::A3-4 removing the selected skill
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-5 preview below 0 (MV only)
+[BBTEST] FACT A3-5: AP 9, a skill previews -1, shown 9
+[BBTEST] PASS review_b2::A3-5 preview below 0 (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-3 G3-4 what a preview leaves behind (MV only)
+[BBTEST] FACT G3-4: real melee defense with Dodge: before 34, while the skill is selected 19, after the cancel 34, one update later 34
+[BBTEST] FACT G3-3: dazed before the preview true, after select and cancel false
+[BBTEST] PASS review_b2::G3-3 G3-4 what a preview leaves behind (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-7 nested preview (MV only)
+[BBTEST] FACT G3-7: cost inside MV_runBetweenPreviewUpdates 1, after a getCostString in it 4
+[BBTEST] PASS review_b2::G3-7 nested preview (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+[BBTEST] FACT G3-6: asyncCall of something else: not run, it crashed the game in run b2-mv-2
+[BBTEST] PASS review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-1 armor in the battle preparation
+[BBTEST] FACT A5-1: BattlePreparation: Hood refused: Source Item is not changable in battle.
+[BBTEST] FACT A5-1: BattlePreparation: Arming Sword allowed
+[BBTEST] FACT A5-1: Ground: Hood refused: Source Item is not changable in battle.
+[BBTEST] FACT A5-1: Ground: Arming Sword allowed
+[BBTEST] PASS review_b2::A5-1 armor in the battle preparation
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-3 names of named items on an enemy
+[BBTEST] FACT A5-3: 64 items, without a name: named_exesword named_buckler_shield
+[BBTEST] PASS review_b2::A5-3 names of named items on an enemy
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-5 allied wolfrider
+[BBTEST] FACT A5-5: PlayerAnimals, wound visible true, flipped: wolf=true wolf_head=true wolf_armor=true injury_body=false body=false head=false armor=false helmet=false
+[BBTEST] FACT A5-5: Enemy, wound visible true, flipped: wolf=false wolf_head=false wolf_armor=false injury_body=false body=false head=false armor=false helmet=false
+[BBTEST] SCREENSHOT wolfriders
+[BBTEST] PASS review_b2::A5-5 allied wolfrider
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G5-5 base item with a parent class of its own (MV only)
+[BBTEST] FACT G5-5: skills of the plain item: items.generic actives.censer_strike actives.censer_castigate
+[BBTEST] FACT G5-5: onEquip without a container: error the index 'getActor' does not exist
+[BBTEST] FACT G5-5: skills of a named sword with it as its base: items.generic actives.censer_strike actives.censer_castigate
+[BBTEST] FACT G5-5: skills of a new plain item afterwards: items.generic actives.censer_strike actives.censer_castigate, and of the named sword: items.generic actives.censer_strike actives.censer_castigate
+[BBTEST] PASS review_b2::G5-5 base item with a parent class of its own (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G5-5 base item for an item without a parent class (MV only)
+[BBTEST] FACT G5-5: parent class item, error empty array
+[BBTEST] PASS review_b2::G5-5 base item for an item without a parent class (MV only)
+[BBTEST] DONE pass=20 fail=0
+== Screenshots (1) ==
+D:\Modding\BattleBrothers\bb-testing\runs\20261231-203515\screenshots\wolfriders.png
+== RESULT: FAILED pass=20 fail=0 errors=1 ==
+== Restoring mods and savegames of the run ==
+   restored 20 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

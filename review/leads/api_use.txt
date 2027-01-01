@@ -1,0 +1,583 @@
+# What MV adds, and where Reforged and Hardened use it
+
+BaseItemScript  (MV: mod_modular_vanilla/hooks/items/item.nut:3)
+    reforged mod_reforged/hooks/items/shields/named/named_bandit_heater_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/heater_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_bandit_kite_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/kite_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_buckler_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/buckler_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_dragon_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/kite_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_full_metal_heater_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/heater_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_golden_round_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/oriental/metal_round_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_lindwurm_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/kite_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_orc_heavy_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/greenskins/orc_heavy_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_red_white_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/kite_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_rider_on_horse_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/heater_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_sipar_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/oriental/metal_round_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_undead_heater_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/heater_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_undead_kite_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/kite_shield";
+    reforged mod_reforged/hooks/items/shields/named/named_wing_shield.nut:2  q.m.BaseItemScript = "scripts/items/shields/heater_shield";
+    reforged mod_reforged/hooks/items/weapons/named/named_axe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/fighting_axe";
+    reforged mod_reforged/hooks/items/weapons/named/named_bardiche.nut:2  q.m.BaseItemScript = "scripts/items/weapons/bardiche";
+    reforged mod_reforged/hooks/items/weapons/named/named_battle_whip.nut:2  q.m.BaseItemScript = "scripts/items/weapons/battle_whip";
+    reforged mod_reforged/hooks/items/weapons/named/named_billhook.nut:2  q.m.BaseItemScript = "scripts/items/weapons/billhook";
+    reforged mod_reforged/hooks/items/weapons/named/named_bladed_pike.nut:2  q.m.BaseItemScript = "scripts/items/weapons/ancient/bladed_pike";
+    reforged mod_reforged/hooks/items/weapons/named/named_cleaver.nut:2  q.m.BaseItemScript = "scripts/items/weapons/military_cleaver";
+    reforged mod_reforged/hooks/items/weapons/named/named_crossbow.nut:2  q.m.BaseItemScript = "scripts/items/weapons/heavy_crossbow";
+    reforged mod_reforged/hooks/items/weapons/named/named_crypt_cleaver.nut:2  q.m.BaseItemScript = "scripts/items/weapons/ancient/crypt_cleaver";
+    reforged mod_reforged/hooks/items/weapons/named/named_dagger.nut:2  q.m.BaseItemScript = "scripts/items/weapons/rondel_dagger";
+    reforged mod_reforged/hooks/items/weapons/named/named_estoc.nut:2  q.m.BaseItemScript = "scripts/items/weapons/estoc";
+    reforged mod_reforged/hooks/items/weapons/named/named_exesword.nut:2  q.m.BaseItemScript = "scripts/items/weapons/exesword";
+    reforged mod_reforged/hooks/items/weapons/named/named_fencing_sword.nut:2  q.m.BaseItemScript = "scripts/items/weapons/fencing_sword";
+    reforged mod_reforged/hooks/items/weapons/named/named_flail.nut:2  q.m.BaseItemScript = "scripts/items/weapons/flail";
+    reforged mod_reforged/hooks/items/weapons/named/named_goblin_falchion.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/goblin_falchion";
+    reforged mod_reforged/hooks/items/weapons/named/named_goblin_heavy_bow.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/goblin_heavy_bow";
+    reforged mod_reforged/hooks/items/weapons/named/named_goblin_pike.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/goblin_pike";
+    reforged mod_reforged/hooks/items/weapons/named/named_goblin_spear.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/goblin_spear";
+    reforged mod_reforged/hooks/items/weapons/named/named_greataxe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greataxe";
+    reforged mod_reforged/hooks/items/weapons/named/named_greatsword.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greatsword";
+    reforged mod_reforged/hooks/items/weapons/named/named_handgonne.nut:2  q.m.BaseItemScript = "scripts/items/weapons/oriental/handgonne";
+    reforged mod_reforged/hooks/items/weapons/named/named_heavy_rusty_axe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/barbarians/heavy_rusty_axe";
+    reforged mod_reforged/hooks/items/weapons/named/named_javelin.nut:2  q.m.BaseItemScript = "scripts/items/weapons/javelin";
+    reforged mod_reforged/hooks/items/weapons/named/named_khopesh.nut:2  q.m.BaseItemScript = "scripts/items/weapons/ancient/khopesh";
+    reforged mod_reforged/hooks/items/weapons/named/named_longaxe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/longaxe";
+    reforged mod_reforged/hooks/items/weapons/named/named_mace.nut:2  q.m.BaseItemScript = "scripts/items/weapons/winged_mace";
+    reforged mod_reforged/hooks/items/weapons/named/named_orc_axe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/orc_axe";
+    reforged mod_reforged/hooks/items/weapons/named/named_orc_cleaver.nut:2  q.m.BaseItemScript = "scripts/items/weapons/greenskins/orc_cleaver";
+    reforged mod_reforged/hooks/items/weapons/named/named_pike.nut:2  q.m.BaseItemScript = "scripts/items/weapons/pike";
+    reforged mod_reforged/hooks/items/weapons/named/named_poleaxe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/poleaxe";
+    reforged mod_reforged/hooks/items/weapons/named/named_polehammer.nut:2  q.m.BaseItemScript = "scripts/items/weapons/polehammer";
+    reforged mod_reforged/hooks/items/weapons/named/named_polemace.nut:2  q.m.BaseItemScript = "scripts/items/weapons/oriental/polemace";
+    reforged mod_reforged/hooks/items/weapons/named/named_qatal_dagger.nut:2  q.m.BaseItemScript = "scripts/items/weapons/oriental/qatal_dagger";
+    reforged mod_reforged/hooks/items/weapons/named/named_rusty_warblade.nut:2  q.m.BaseItemScript = "scripts/items/weapons/barbarians/rusty_warblade";
+    reforged mod_reforged/hooks/items/weapons/named/named_shamshir.nut:2  q.m.BaseItemScript = "scripts/items/weapons/shamshir";
+    reforged mod_reforged/hooks/items/weapons/named/named_skullhammer.nut:2  q.m.BaseItemScript = "scripts/items/weapons/barbarians/skull_hammer";
+    reforged mod_reforged/hooks/items/weapons/named/named_spear.nut:2  q.m.BaseItemScript = "scripts/items/weapons/fighting_spear";
+    reforged mod_reforged/hooks/items/weapons/named/named_spetum.nut:2  q.m.BaseItemScript = "scripts/items/weapons/spetum";
+    reforged mod_reforged/hooks/items/weapons/named/named_sword.nut:2  q.m.BaseItemScript = "scripts/items/weapons/noble_sword";
+    reforged mod_reforged/hooks/items/weapons/named/named_swordlance.nut:2  q.m.BaseItemScript = "scripts/items/weapons/oriental/swordlance";
+    reforged mod_reforged/hooks/items/weapons/named/named_three_headed_flail.nut:2  q.m.BaseItemScript = "scripts/items/weapons/three_headed_flail";
+    reforged mod_reforged/hooks/items/weapons/named/named_throwing_axe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/throwing_axe";
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_flail.nut:2  q.m.BaseItemScript = "scripts/items/weapons/two_handed_flail";
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_hammer.nut:2  q.m.BaseItemScript = "scripts/items/weapons/two_handed_hammer";
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_mace.nut:2  q.m.BaseItemScript = "scripts/items/weapons/two_handed_flanged_mace";
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_scimitar.nut:2  q.m.BaseItemScript = "scripts/items/weapons/oriental/two_handed_scimitar";
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_spiked_mace.nut:2  q.m.BaseItemScript = "scripts/items/weapons/barbarians/two_handed_spiked_mace";
+    reforged mod_reforged/hooks/items/weapons/named/named_warbow.nut:2  q.m.BaseItemScript = "scripts/items/weapons/war_bow";
+    reforged mod_reforged/hooks/items/weapons/named/named_warbrand.nut:2  q.m.BaseItemScript = "scripts/items/weapons/warbrand";
+    reforged mod_reforged/hooks/items/weapons/named/named_warhammer.nut:2  q.m.BaseItemScript = "scripts/items/weapons/warhammer";
+    reforged mod_reforged/hooks/items/weapons/named/named_warscythe.nut:2  q.m.BaseItemScript = "scripts/items/weapons/ancient/warscythe";
+    reforged scripts/items/weapons/named/named_rf_battle_axe.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_battle_axe";
+    reforged scripts/items/weapons/named/named_rf_halberd.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_halberd";
+    reforged scripts/items/weapons/named/named_rf_kriegsmesser.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_kriegsmesser";
+    reforged scripts/items/weapons/named/named_rf_longsword.nut:12  this.m.BaseItemScript = "scripts/items/weapons/longsword";
+    reforged scripts/items/weapons/named/named_rf_poleaxe.nut:13  this.m.BaseItemScript = "scripts/items/weapons/rf_poleaxe";
+    reforged scripts/items/weapons/named/named_rf_poleflail.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_poleflail";
+    reforged scripts/items/weapons/named/named_rf_swordstaff.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_swordstaff";
+    reforged scripts/items/weapons/named/named_rf_voulge.nut:12  this.m.BaseItemScript = "scripts/items/weapons/rf_voulge";
+    hardened mod_hardened/api/hooks/items/weapons/named/named_weapon.nut:31  if (this.m.BaseItemScript != null)
+    hardened mod_hardened/api/hooks/items/weapons/named/named_weapon.nut:33  local baseItem = ::new(this.m.BaseItemScript);
+    hardened mod_hardened/hooks/items/shields/named/named_shield.nut:7  if (this.m.BaseItemScript != null)
+    hardened mod_hardened/hooks/items/shields/named/named_shield.nut:11  this.onEquip = ::new(this.m.BaseItemScript).onEquip;
+    hardened mod_hardened/hooks/items/weapons/named/named_rf_draugr_bardiche.nut:8  this.m.BaseItemScript = "scripts/items/weapons/rf_draugr/rf_draugr_greataxe";
+    hardened mod_hardened/hooks_last/shield_last.nut:10  if (this.isItemType(::Const.Items.ItemType.Named) && this.m.BaseItemScript != null)
+    hardened mod_hardened/hooks_last/shield_last.nut:12  local baseItem = ::new(this.m.BaseItemScript);
+    hardened mod_hardened/hooks_last/shield_last.nut:34  if (this.isItemType(::Const.Items.ItemType.Named) && this.m.BaseItemScript != null)
+    hardened mod_hardened/hooks_last/shield_last.nut:36  local baseItem = ::new(this.m.BaseItemScript);
+getBaseItemFields  (MV: mod_modular_vanilla/hooks/items/item.nut:7)
+    reforged mod_reforged/hooks/items/shields/named/named_shield.nut:2  q.getBaseItemFields = @(__original) { function getBaseItemFields()
+    reforged mod_reforged/hooks/items/shields/named/named_shield.nut:7  }}.getBaseItemFields;
+    reforged mod_reforged/hooks/items/weapons/named/named_weapon.nut:2  q.getBaseItemFields = @(__original) { function getBaseItemFields()
+    reforged mod_reforged/hooks/items/weapons/named/named_weapon.nut:7  }}.getBaseItemFields;
+    hardened mod_hardened/hooks/items/weapons/named/named_weapon.nut:6  q.getBaseItemFields = @(__original) function()
+getPreviewMovement  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:93)
+    reforged mod_reforged/hooks/skills/perks/perk_mastery_spear.nut:51  if (actor.getPreviewMovement() != null && actor.getPreviewMovement().Tiles + this.m.TilesMoved > this.getMaxTilesAllowed())
+    reforged mod_reforged/hooks/skills/skill_container.nut:75  if (actor.getPreviewMovement() != null)
+    reforged scripts/skills/perks/perk_rf_opportunist.nut:110  if (actor.getPreviewMovement() != null)
+    reforged scripts/skills/perks/perk_rf_opportunist.nut:112  isPrimed = isPrimed || this.canProcOntile(actor.getPreviewMovement().End);
+    reforged scripts/skills/perks/perk_rf_steady_brace.nut:59  if (this.getContainer().getActor().getPreviewMovement() != null)
+    reforged scripts/skills/perks/perk_rf_vanquisher.nut:80  isValid = !this.m.IsSpent && ((actor.getPreviewMovement() != null && this.isTileValid(actor.getPreviewMovement().End)) || (actor.getPreviewSkill() != 
+    reforged scripts/skills/perks/perk_rf_vigorous_assault.nut:68  this.m.NumTilesMoved += actor.getPreviewMovement().Tiles;
+    reforged scripts/skills/special/rf_formidable_approach_manager.nut:29  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/actives/footwork.nut:61  local additionalPreviewDistance = actor.isPreviewing() && actor.getPreviewMovement() != null ? actor.getPreviewMovement().Tiles : 0;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_fresh_and_furious.nut:41  if (!actor.isPreviewing() || actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_leverage.nut:21  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_leverage.nut:24  customOrigin = actor.getPreviewMovement().End;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_opportunist.nut:77  local additionalPreviewDistance = actor.isPreviewing() && actor.getPreviewMovement() != null ? actor.getPreviewMovement().Tiles : 0;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_the_rush_of_battle.nut:56  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_the_rush_of_battle.nut:59  customOrigin = actor.getPreviewMovement().End;
+    hardened mod_hardened/hooks_last/turn_sequence_bar.nut:13  if (activeEntity.getPreviewMovement() == null) return;
+getPreviewSkill  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:87)
+    reforged mod_reforged/hooks/skills/actives/recover_skill.nut:43  if (::MSU.isEqual(this.getContainer().getActor().getPreviewSkill(), this))
+    reforged mod_reforged/hooks/skills/perks/perk_mastery_spear.nut:54  if (actor.getPreviewSkill() != null && this.isSkillValid(actor.getPreviewSkill()))
+    reforged scripts/skills/injury/rf_dislocated_jaw_injury.nut:75  if (this.m.IsApplyingBraveryMult || actor.isPreviewing() && actor.getPreviewSkill() != null && !actor.getPreviewSkill().isAttack())
+    reforged scripts/skills/perks/perk_rf_combo.nut:71  if (actor.isPreviewing() && actor.getPreviewSkill() != null && actor.getPreviewSkill().getActionPointCost() != 0)
+    reforged scripts/skills/perks/perk_rf_fresh_and_furious.nut:119  if (!this.m.IsSpent && !this.m.RequiresRecover && actor.isPreviewing() && actor.getPreviewSkill() != null && actor.getPreviewSkill().getID() != "activ
+    reforged scripts/skills/perks/perk_rf_fresh_and_furious.nut:121  _costsPreview.actionPointsPreview = this.getRefundedActionPoints(_costsPreview.actionPointsPreview, actor.getPreviewSkill().getActionPointCost());
+    reforged scripts/skills/perks/perk_rf_opportunist.nut:114  else if (actor.getPreviewSkill() != null)
+    reforged scripts/skills/perks/perk_rf_opportunist.nut:117  if (attacksRemaining != 0 && this.isSkillValid(actor.getPreviewSkill()))
+    reforged scripts/skills/perks/perk_rf_vanquisher.nut:80  isValid = !this.m.IsSpent && ((actor.getPreviewMovement() != null && this.isTileValid(actor.getPreviewMovement().End)) || (actor.getPreviewSkill() != 
+    reforged scripts/skills/perks/perk_rf_vigorous_assault.nut:61  if (!actor.isPlacedOnMap() || actor.isPreviewing() && actor.getPreviewSkill() != null) // The effect of this skill expires upon using any skill, so we
+    hardened mod_hardened/hooks/skills/perks/perk_rf_leverage.nut:18  if (actor.isPreviewing() && actor.getPreviewSkill() != null && this.isSkillValid(actor.getPreviewSkill())) return;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_opportunist.nut:74  if (actor.isPreviewing() && actor.getPreviewSkill() != null && this.isSkillValid(actor.getPreviewSkill())) return;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_rattle.nut:21  local skill = this.getContainer().getActor().getPreviewSkill();
+getQueryTargetValueMult  (MV: mod_modular_vanilla/hooks/skills/skill.nut:679, mod_modular_vanilla/hooks/skills/skill_container.nut:45)
+    reforged scripts/skills/perks/perk_rf_rebuke.nut:79  function getQueryTargetValueMult( _entity, _target, _skill )
+    hardened mod_hardened/api/hooks/ai/tactical/behavior.nut:9  return _user.getSkills().getQueryTargetValueMult(_user, _target, _usedSkill) * _target.getSkills().getQueryTargetValueMult(_user, _target, _usedSkill)
+    hardened mod_hardened/api/hooks_early/skills/actives/throw_fire_bomb_skill.nut:17  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/ai/tactical/behavior.nut:18  this.m.Score *= _entity.getSkills().getQueryTargetValueMult(_entity, target, this.m.Skill) * target.getSkills().getQueryTargetValueMult(_entity, targe
+    hardened mod_hardened/hooks/skills/actives/disarm_skill.nut:31  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/gruesome_feast.nut:13  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/rf_command_skill.nut:93  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/rf_flaming_arrows_skill.nut:60  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/rf_net_pull_skill.nut:22  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/split_shield.nut:76  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/throw_dirt_skill.nut:8  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/actives/throw_spear_skill.nut:30  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/effects/charmed_effect.nut:50  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/effects/hex_master_effect.nut:28  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bolster.nut:62  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_death_dealer.nut:65  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_exploit_opening.nut:102  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_formidable_approach.nut:122  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_fresh_and_furious.nut:78  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_hybridization.nut:65  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_kingfisher.nut:174  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_phalanx.nut:81  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_supporter.nut:3  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_sweeping_strikes.nut:71  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_unstoppable.nut:111  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_wear_them_down.nut:26  q.getQueryTargetValueMult = @(__original) function( _user, _target, _skill )
+    hardened scripts/skills/effects/hd_feral_rage_effect.nut:163  function getQueryTargetValueMult( _user, _target, _skill )
+    hardened scripts/skills/effects/hd_rebuke_effect.nut:90  function getQueryTargetValueMult( _user, _target, _skill )
+    hardened scripts/skills/items/hd_skill_ignore_accessory_effect.nut:13  function getQueryTargetValueMult( _user, _target, _skill )
+    hardened scripts/skills/items/hd_skill_ignore_accessory_effect.nut:15  local ret = this.skill.getQueryTargetValueMult(_user, _target, _skill);
+    hardened scripts/skills/perks/perk_hd_one_with_the_shield.nut:86  function getQueryTargetValueMult( _user, _target, _skill )
+    hardened scripts/skills/perks/perk_hd_parry.nut:118  function getQueryTargetValueMult( _user, _target, _skill )
+isPreviewing  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:81)
+    reforged mod_reforged/hooks/skills/actives/recover_skill.nut:16  local colorNegative = this.m.HasMovedOrUsedSkill || !::MSU.isNull(this.getContainer()) && !::MSU.isNull(this.getContainer().getActor()) && this.getCon
+    reforged mod_reforged/hooks/skills/actives/recover_skill.nut:89  return !this.getContainer().getActor().isPreviewing() && __original();
+    reforged mod_reforged/hooks/skills/perks/perk_mastery_spear.nut:49  if (actor.isPreviewing())
+    reforged scripts/skills/actives/rf_en_garde_toggle_skill.nut:167  if (!this.getContainer().getActor().isPreviewing())
+    reforged scripts/skills/injury/rf_dislocated_jaw_injury.nut:75  if (this.m.IsApplyingBraveryMult || actor.isPreviewing() && actor.getPreviewSkill() != null && !actor.getPreviewSkill().isAttack())
+    reforged scripts/skills/perks/perk_rf_combo.nut:71  if (actor.isPreviewing() && actor.getPreviewSkill() != null && actor.getPreviewSkill().getActionPointCost() != 0)
+    reforged scripts/skills/perks/perk_rf_fresh_and_furious.nut:119  if (!this.m.IsSpent && !this.m.RequiresRecover && actor.isPreviewing() && actor.getPreviewSkill() != null && actor.getPreviewSkill().getID() != "activ
+    reforged scripts/skills/perks/perk_rf_king_of_all_weapons.nut:31  if (actor.isPreviewing())
+    reforged scripts/skills/perks/perk_rf_opportunist.nut:108  if (actor.isPreviewing())
+    reforged scripts/skills/perks/perk_rf_vanquisher.nut:76  if (actor.isPreviewing())
+    reforged scripts/skills/perks/perk_rf_vigorous_assault.nut:61  if (!actor.isPlacedOnMap() || actor.isPreviewing() && actor.getPreviewSkill() != null) // The effect of this skill expires upon using any skill, so we
+    reforged scripts/skills/perks/perk_rf_vigorous_assault.nut:66  if (actor.isPreviewing())
+    reforged scripts/skills/special/rf_formidable_approach_manager.nut:29  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/actives/footwork.nut:61  local additionalPreviewDistance = actor.isPreviewing() && actor.getPreviewMovement() != null ? actor.getPreviewMovement().Tiles : 0;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_fresh_and_furious.nut:41  if (!actor.isPreviewing() || actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_leverage.nut:18  if (actor.isPreviewing() && actor.getPreviewSkill() != null && this.isSkillValid(actor.getPreviewSkill())) return;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_leverage.nut:21  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_opportunist.nut:74  if (actor.isPreviewing() && actor.getPreviewSkill() != null && this.isSkillValid(actor.getPreviewSkill())) return;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_opportunist.nut:77  local additionalPreviewDistance = actor.isPreviewing() && actor.getPreviewMovement() != null ? actor.getPreviewMovement().Tiles : 0;
+    hardened mod_hardened/hooks/skills/perks/perk_rf_the_rush_of_battle.nut:56  if (actor.isPreviewing() && actor.getPreviewMovement() != null)
+    hardened mod_hardened/hooks_last/turn_sequence_bar.nut:12  if (!activeEntity.isPreviewing()) return;
+MV_addTraits  (MV: mod_modular_vanilla/hooks/entity/tactical/player.nut:28)
+    reforged mod_reforged/hooks/skills/traits/player_character_trait.nut:36  foreach (t in this.getContainer().getActor().MV_addTraits(count))
+MV_applyInjury  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:245)
+    reforged scripts/skills/perks/perk_rf_bone_breaker.nut:57  _targetEntity.MV_applyInjury(_skill, hitInfo);
+    reforged scripts/skills/perks/perk_rf_mauler.nut:59  _targetEntity.MV_applyInjury(_skill, hitInfo);
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:8  q.m.Temp_InjuryMockObject <- null;		// Mockobject for the MV_applyInjury function of actor.nut
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:27  this.m.Temp_InjuryMockObject = ::Hardened.mockFunction(_targetEntity, "MV_applyInjury", function(_skill, _hitInfo) {
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:60  local boneBreakerInjury = _targetEntity.MV_applyInjury(_skill, hitinfo);
+MV_calcFatigueDamageReceived  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:162)
+    reforged mod_reforged/hooks/skills/actives/throw_spear_skill.nut:82  targetEntity.setFatigue(::Math.min(targetEntity.getFatigueMax(), targetEntity.getFatigue() + targetEntity.MV_calcFatigueDamageReceived(this, hitInfo))
+MV_calcHitpointsDamageReceived  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:134)
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:427  q.MV_calcHitpointsDamageReceived = @(__original) function( _skill, _hitInfo )
+MV_doPreviewUpdate  (MV: mod_modular_vanilla/hooks/skills/skill_container.nut:10)
+    reforged mod_reforged/hitchance_overlay.nut:432  _actor.getSkills().MV_doPreviewUpdate(_isPreviewing);
+MV_ForbiddenMoraleStates  (MV: mod_modular_vanilla/hooks/config/character.nut:50)
+    reforged scripts/skills/effects/rf_banshee_potion_effect.nut:49  for (local i = _properties.MV_ForbiddenMoraleStates.len() - 1; i >= 0; i--)
+    reforged scripts/skills/effects/rf_banshee_potion_effect.nut:51  if (_properties.MV_ForbiddenMoraleStates[i] == ::Const.MoraleState.Confident)
+    reforged scripts/skills/effects/rf_banshee_potion_effect.nut:53  _properties.MV_ForbiddenMoraleStates.remove(i);
+    reforged scripts/skills/effects/rf_barrow_chant_debuff_effect.nut:74  while (actor.getCurrentProperties().MV_ForbiddenMoraleStates.find(newState) != null)
+    reforged scripts/skills/effects/rf_barrow_chant_debuff_effect.nut:92  _properties.MV_ForbiddenMoraleStates.push(::Const.MoraleState.Confident);
+MV_getCurrentAttackInfo  (MV: mod_modular_vanilla/hooks/states/tactical_state.nut:25)
+    reforged scripts/skills/effects/rf_bearded_blade_effect.nut:64  if (_skill.isRanged() || !_attacker.isAlive() || _attacker.isAlliedWith(this.getContainer().getActor()) || ::MSU.isNull(::Tactical.State.MV_getCurrent
+    reforged scripts/skills/effects/rf_bearded_blade_effect.nut:79  if (!_targetEntity.isAlive() || ::MSU.isNull(::Tactical.State.MV_getCurrentAttackInfo()) || ::Math.rand(1, 100) > ::Tactical.State.MV_getCurrentAttack
+    reforged scripts/skills/effects/rf_whimpering_veil_effect.nut:54  local attackInfo = ::Tactical.State.MV_getCurrentAttackInfo();
+    reforged scripts/skills/perks/perk_rf_kingfisher.nut:38  if (this.m.IsSpent || _skill.isRanged() || ::MSU.isNull(::Tactical.State.MV_getCurrentAttackInfo()) || ::Math.rand(1, 100) > ::Tactical.State.MV_getCu
+MV_getCurrentHitInfo  (MV: mod_modular_vanilla/hooks/states/tactical_state.nut:13)
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:50  local hitinfo = ::Tactical.State.MV_getCurrentHitInfo();
+    hardened scripts/skills/effects/hd_intoxication_effect.nut:66  local hitInfo = ::Tactical.State.MV_getCurrentHitInfo();
+    hardened scripts/skills/special/hd_burnable_roots_effect.nut:19  if (::Tactical.State.MV_getCurrentHitInfo().DamageType != ::Const.Damage.DamageType.Burning) return;
+MV_getDamageArmor  (MV: mod_modular_vanilla/hooks/skills/skill.nut:80)
+    hardened mod_hardened/hooks/skills/skill.nut:150  q.MV_getDamageArmor = @(__original) function( _properties, _targetEntity = null )
+    hardened mod_hardened/hooks/skills/skill.nut:156  ::logWarning("Hardened: MV_getDamageArmor on " + this.getID() + " - no hitpoint roll recorded (called alone, wrong order, or rand mismatch)");
+MV_getDamageRegular  (MV: mod_modular_vanilla/hooks/skills/skill.nut:67)
+    hardened mod_hardened/hooks/skills/skill.nut:119  q.MV_getDamageRegular = @(__original) function( _properties, _targetEntity = null )
+MV_getDiversionTarget  (MV: mod_modular_vanilla/hooks/skills/skill.nut:125)
+    hardened mod_hardened/hooks/skills/skill.nut:175  q.MV_getDiversionTarget = @(__original) { function MV_getDiversionTarget( _user, _targetEntity, _propertiesForUse = null )
+    hardened mod_hardened/hooks/skills/skill.nut:241  }}.MV_getDiversionTarget;
+MV_getHireableCharacterBackgrounds  (MV: mod_modular_vanilla/hooks/config/character_backgrounds.nut:14)
+    reforged scripts/scenarios/world/rf_random_solo.nut:27  bro.setStartValuesEx(::Const.MV_getHireableCharacterBackgrounds());
+    reforged scripts/scenarios/world/rf_random_trio.nut:25  bro.setStartValuesEx(::Const.MV_getHireableCharacterBackgrounds());
+    hardened mod_hardened/hooks/entity/world/settlements/situations/situation.nut:70  local allCharacterBackgrounds = clone ::Const.MV_getHireableCharacterBackgrounds();
+    hardened mod_hardened/hooks/entity/world/settlements/situations/situation.nut:74  foreach (background in ::Const.MV_getHireableCharacterBackgrounds())
+MV_getHitchance  (MV: mod_modular_vanilla/hooks/skills/skill.nut:209)
+    hardened mod_hardened/api/hooks/skills/skill.nut:146  q.MV_getHitchance = @(__original) { function MV_getHitchance( _targetEntity, _considerDiversion = true, _propertiesForUse = null, _propertiesForDefens
+    hardened mod_hardened/api/hooks/skills/skill.nut:155  }}.MV_getHitchance;
+MV_getMaxStartingTraits  (MV: mod_modular_vanilla/hooks/entity/tactical/player.nut:20)
+    reforged mod_reforged/hooks/entity/tactical/player.nut:122  q.MV_getMaxStartingTraits = @() { function MV_getMaxStartingTraits()
+    reforged mod_reforged/hooks/entity/tactical/player.nut:125  }}.MV_getMaxStartingTraits;
+MV_getPlayerPartyStrengthMult  (MV: mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:4)
+    reforged scripts/scenarios/world/rf_old_swordmaster_scenario.nut:163  function MV_getPlayerPartyStrengthMult()
+MV_getStrengthRaw  (MV: mod_modular_vanilla/hooks/entity/tactical/player.nut:6)
+    hardened mod_hardened/hooks/entity/tactical/player.nut:220  q.MV_getStrengthRaw = @() function()
+MV_HeadshotInjuryThresholdMult  (MV: mod_modular_vanilla/hooks/config/character.nut:13)
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:284  local headshotBonus = _hitInfo.BodyPart == ::Const.BodyPart.Head ? ::Const.Combat.MV_HeadshotInjuryThresholdMult : 1.0;
+    hardened mod_hardened/hooks/config/character.nut:36  ::Const.Combat.MV_HeadshotInjuryThresholdMult = 1.0;	// Modular Vanilla: 1.25
+MV_HitChanceMax  (MV: mod_modular_vanilla/hooks/config/character.nut:15)
+    hardened mod_hardened/api/hooks/skills/skill.nut:38  local oldMV_HitChanceMax = ::Const.Combat.MV_HitChanceMax;
+    hardened mod_hardened/api/hooks/skills/skill.nut:39  ::Const.Combat.MV_HitChanceMax = this.getContainer().getActor().getCurrentProperties().HD_HitChanceMax;
+    hardened mod_hardened/api/hooks/skills/skill.nut:41  ::Const.Combat.MV_HitChanceMax = oldMV_HitChanceMax;
+    hardened mod_hardened/api/hooks/skills/skill.nut:149  local oldMV_HitChanceMax = ::Const.Combat.MV_HitChanceMax;
+    hardened mod_hardened/api/hooks/skills/skill.nut:150  ::Const.Combat.MV_HitChanceMax = this.getContainer().getActor().getCurrentProperties().HD_HitChanceMax;
+    hardened mod_hardened/api/hooks/skills/skill.nut:152  ::Const.Combat.MV_HitChanceMax = oldMV_HitChanceMax;
+    hardened mod_hardened/hooks/config/character.nut:100  ::Const.CharacterProperties.HD_HitChanceMax <- ::Const.Combat.MV_HitChanceMax;		// Maximum chance to hit for this actor
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:140  "Maximum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMax + "%") + "\n\n" +
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:166  "Maximum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMax + "%") + "\n\n" +
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:320  "Maximum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMax + "%")
+MV_HitChanceMin  (MV: mod_modular_vanilla/hooks/config/character.nut:14)
+    reforged mod_reforged/hooks/config/strings.nut:1147  "A partner\'s melee [AOE|Concept.AOE] attacks never have more than " + ::MSU.Text.colorPositive(::Const.Combat.MV_HitChanceMin + "%") + " chance to hi
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:139  "Minimum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMin + "%") + "\n" +
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:165  "Minimum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMin + "%") + "\n" +
+    hardened mod_hardened/hooks_first_world_init/nested_tooltips.nut:319  "Minimum Hitchance: " + ::MSU.Text.colorNeutral(::Const.Combat.MV_HitChanceMin + "%") + "\n" +
+MV_IsDoingPreviewUpdate  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:64)
+    reforged mod_reforged/hitchance_overlay.nut:436  _actor.m.MV_IsDoingPreviewUpdate = false;
+    reforged mod_reforged/hooks/skills/skill_container.nut:30  if (!this.getActor().m.MV_IsDoingPreviewUpdate && ::Tactical.isActive())
+MV_IsPreviewing  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:65)
+    reforged mod_reforged/hitchance_overlay.nut:429  local wasPreviewing = _actor.m.MV_IsPreviewing;
+    reforged mod_reforged/hitchance_overlay.nut:437  _actor.m.MV_IsPreviewing = wasPreviewing;
+MV_onAttackEntityMissed  (MV: mod_modular_vanilla/hooks/skills/skill.nut:321)
+    hardened mod_hardened/api/hooks/skills/skill.nut:140  q.MV_onAttackEntityMissed = @(__original) function( _attackInfo )
+MV_onAttackRolled  (MV: mod_modular_vanilla/hooks/skills/skill.nut:420)
+    hardened mod_hardened/hooks/skills/skill.nut:141  q.MV_onAttackRolled = @(__original) { function MV_onAttackRolled( _attackInfo )
+    hardened mod_hardened/hooks/skills/skill.nut:148  }}.MV_onAttackRolled;
+MV_onWorldEntitySpawned  (MV: mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:12)
+    reforged scripts/scenarios/world/rf_old_swordmaster_scenario.nut:201  function MV_onWorldEntitySpawned( _entity )
+MV_PropertiesForBeingHit  (MV: mod_modular_vanilla/hooks/config/tactical.nut:24)
+    reforged mod_reforged/hooks/skills/actives/throw_spear_skill.nut:80  hitInfo.MV_PropertiesForBeingHit = targetEntity.getCurrentProperties();
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:434  local p = _hitInfo.MV_PropertiesForBeingHit;
+MV_PropertiesForUse  (MV: mod_modular_vanilla/hooks/config/tactical.nut:22)
+    hardened scripts/skills/special/hd_direct_damage_limiter.nut:22  if (!_hitInfo.MV_PropertiesForUse.IsIgnoringArmorOnAttack)
+MV_selectInjury  (MV: mod_modular_vanilla/hooks/entity/tactical/actor.nut:210)
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:282  q.MV_selectInjury = @() { function MV_selectInjury( _skill, _hitInfo )
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:308  }}.MV_selectInjury;
+MV_StrengthMult  (MV: mod_modular_vanilla/hooks/config/character.nut:31)
+    reforged scripts/skills/effects/rf_old_swordmaster_scenario_avatar_effect.nut:144  _properties.MV_StrengthMult *= this.getPlayerPartyStrengthMult();
+    hardened mod_hardened/hooks/skills/injury/injury.nut:131  _properties.MV_StrengthMult *= 0.9;
+    hardened mod_hardened/hooks/skills/injury_permanent/permanent_injury.nut:7  _properties.MV_StrengthMult *= 0.9;
+onCostsPreview  (MV: mod_modular_vanilla/hooks/skills/skill.nut:684, mod_modular_vanilla/hooks/skills/skill_container.nut:63)
+    reforged mod_reforged/hooks/skills/actives/recover_skill.nut:40  q.onCostsPreview = @(__original) { function onCostsPreview( _costsPreview )
+    reforged mod_reforged/hooks/skills/actives/recover_skill.nut:47  }}.onCostsPreview;
+    reforged mod_reforged/hooks/skills/skill_container.nut:70  q.onCostsPreview = @(__original) { function onCostsPreview( _costsPreview )
+    reforged mod_reforged/hooks/skills/skill_container.nut:79  }}.onCostsPreview;
+    reforged scripts/skills/perks/perk_rf_fresh_and_furious.nut:115  function onCostsPreview( _costsPreview )
+    hardened mod_hardened/hooks/skills/perks/perk_rf_rattle.nut:17  q.onCostsPreview = @(__original) function( _costsPreview )
+randomizeValues  (MV: mod_modular_vanilla/hooks/items/item.nut:25)
+    reforged mod_reforged/hooks/items/shields/named/named_shield.nut:29  q.randomizeValues = @() { function randomizeValues()
+    reforged mod_reforged/hooks/items/shields/named/named_shield.nut:63  }}.randomizeValues;
+    reforged scripts/items/weapons/named/named_rf_battle_axe.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_draugr_bardiche.nut:28  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_draugr_greatsword.nut:31  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_halberd.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_kriegsmesser.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_longsword.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_poleaxe.nut:14  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_poleflail.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_swordstaff.nut:13  this.randomizeValues();
+    reforged scripts/items/weapons/named/named_rf_voulge.nut:13  this.randomizeValues();
+    hardened mod_hardened/api/hooks/items/weapons/named/named_weapon.nut:7  q.randomizeValues = @(__original) function()
+    hardened mod_hardened/hooks/items/helmets/named/named_helmet.nut:4  q.randomizeValues = @(__original) function()
+    hardened mod_hardened/hooks/items/shields/named/named_shield.nut:5  q.randomizeValues = @() function()
+    hardened mod_hardened/hooks/items/weapons/named/named_rf_draugr_bardiche.nut:9  this.randomizeValues();
+    hardened mod_hardened/hooks/items/weapons/named/named_rf_draugr_greatsword.nut:20  this.randomizeValues();
+setValuesBeforeRandomize  (MV: mod_modular_vanilla/hooks/items/item.nut:13)
+    reforged mod_reforged/hooks/items/shields/named/named_buckler_shield.nut:4  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    reforged mod_reforged/hooks/items/shields/named/named_buckler_shield.nut:9  }}.setValuesBeforeRandomize;
+    reforged mod_reforged/hooks/items/shields/named/named_full_metal_heater_shield.nut:4  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    reforged mod_reforged/hooks/items/shields/named/named_full_metal_heater_shield.nut:11  }}.setValuesBeforeRandomize;
+    reforged mod_reforged/hooks/items/weapons/named/named_skullhammer.nut:4  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    reforged mod_reforged/hooks/items/weapons/named/named_skullhammer.nut:13  }}.setValuesBeforeRandomize;
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_spiked_mace.nut:4  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    reforged mod_reforged/hooks/items/weapons/named/named_two_handed_spiked_mace.nut:13  }}.setValuesBeforeRandomize;
+    reforged mod_reforged/hooks/items/weapons/named/named_warbrand.nut:4  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    reforged mod_reforged/hooks/items/weapons/named/named_warbrand.nut:13  }}.setValuesBeforeRandomize;
+    hardened mod_hardened/hooks/items/shields/named/named_buckler_shield.nut:18  q.setValuesBeforeRandomize = @(__original) { function setValuesBeforeRandomize( _baseItem )
+    hardened mod_hardened/hooks/items/shields/named/named_buckler_shield.nut:26  }}.setValuesBeforeRandomize;
+    hardened mod_hardened/hooks/items/shields/named/named_shield.nut:46  q.setValuesBeforeRandomize = @(__original) function( _baseItem )
+    hardened mod_hardened/hooks/items/weapons/named/named_warbrand.nut:2  q.setValuesBeforeRandomize = @(__original) function( _baseItem )
+
+## Added by MV, used by neither mod
+getCostsPreview, IsUsingBaseItemSkills, MV_ArmorRemaining, MV_AttackInfo, MV_calcArmorDamageReceived, MV_checkMoraleOnDamageReceived, MV_checkMoraleOnMovementFinish, MV_CostsPreview, __MV_CurrentAttackInfos, __MV_CurrentHitInfos, __MV_CurrentVisibilityActorID, MV_DiversionDamageMult, MV_DiversionHitChanceAdd, MV_doAttackShake, MV_doCostsPreview, __MV_FirstSlotEntityID, __MV_generateHireableCharacterBackgroundsList, MV_getDamageDirect, MV_getDiversionChance, MV_getEmptyBroStrength, MV_getFatalityType, MV_getMoraleCheckSupport, MV_getMoraleCheckThreat, MV_getShieldBonus, MV_getStrength, __MV_hasGeneratedHireableCharacterBackgrounds, MV_HireableCharacterBackgrounds, __MV_HitInfo, __MV_IsDuringOnDamageReceived, MV_isMoraleCheckValid, MV_LastRumorFlag, MV_MoraleCheckBraveryCallbacks, MV_onAttackEntityHit, MV_onBeforeDeathConfirmed, MV_onInjuryReceived, MV_onLocationEntered, MV_onMoraleStateChanged, MV_PreviewMovement, MV_PreviewSkill, MV_printAttackToLog, MV_PropertiesForDefense, MV_runBetweenPreviewUpdates, resetPreview
+
+## Their hooks on functions that MV replaces
+    reforged wraps        entity/tactical/actor :: checkMorale  mod_reforged/hooks/entity/tactical/actor.nut:128
+    reforged wraps        entity/tactical/actor :: onMovementFinish  mod_reforged/hooks/experimental_modules/ai_agent_fixes.nut:263
+    reforged wraps        entity/tactical/actor :: onMovementFinish  mod_reforged/hooks/experimental_modules/onAnySkillExecutedFully.nut:462
+    reforged wraps        skills/actives/aimed_shot :: onAfterUpdate  mod_reforged/hooks/skills/actives/aimed_shot.nut:43
+    reforged replaces     skills/actives/hook :: onAfterUpdate  mod_reforged/hooks/skills/actives/hook.nut:5
+    reforged replaces     skills/actives/impale :: onAfterUpdate  mod_reforged/hooks/skills/actives/impale.nut:5
+    reforged replaces     skills/actives/perforate_skill :: onAfterUpdate  mod_reforged/hooks/skills/actives/perforate_skill.nut:60
+    reforged wraps        skills/actives/quick_shot :: onAfterUpdate  mod_reforged/hooks/skills/actives/quick_shot.nut:43
+    reforged replaces     skills/actives/reap_skill :: onAfterUpdate  mod_reforged/hooks/skills/actives/reap_skill.nut:5
+    reforged replaces     skills/actives/repel :: onAfterUpdate  mod_reforged/hooks/skills/actives/repel.nut:5
+    reforged replaces     skills/actives/rupture :: onAfterUpdate  mod_reforged/hooks/skills/actives/rupture.nut:20
+    reforged wraps        skills/actives/shieldwall :: onAfterUpdate  mod_reforged/hooks/skills/actives/shieldwall.nut:43
+    reforged replaces     skills/actives/shoot_bolt :: onAfterUpdate  mod_reforged/hooks/skills/actives/shoot_bolt.nut:45
+    reforged replaces     skills/actives/shoot_stake :: onAfterUpdate  mod_reforged/hooks/skills/actives/shoot_stake.nut:44
+    reforged replaces     skills/actives/skewer_skill :: onAfterUpdate  mod_reforged/hooks/skills/actives/skewer_skill.nut:38
+    reforged wraps        skills/actives/sling_stone_skill :: onAfterUpdate  mod_reforged/hooks/skills/actives/sling_stone_skill.nut:29
+    reforged replaces     skills/actives/strike_skill :: onAfterUpdate  mod_reforged/hooks/skills/actives/strike_skill.nut:5
+    reforged wraps        skills/actives/throw_axe :: onAfterUpdate  mod_reforged/hooks/skills/actives/throw_axe.nut:49
+    reforged wraps        skills/actives/throw_javelin :: onAfterUpdate  mod_reforged/hooks/skills/actives/throw_javelin.nut:49
+    hardened wraps        entity/tactical/actor :: checkMorale  mod_hardened/api/hooks/entity/tactical/actor.nut:36
+    hardened wraps        entity/tactical/actor :: onMovementFinish  mod_hardened/api/hooks/entity/tactical/actor.nut:66
+    hardened wraps        entity/tactical/actor :: onMovementFinish  mod_hardened/api/hooks/entity/tactical/actor.nut:73
+    hardened wraps        entity/tactical/actor :: setMoraleState  mod_hardened/api/hooks/entity/tactical/actor.nut:145
+    hardened wraps        skills/skill :: attackEntity  mod_hardened/api/hooks/skills/skill.nut:35
+    hardened wraps        skills/skill :: onScheduledTargetHit  mod_hardened/api/hooks/skills/skill.nut:62
+    hardened replaces     skills/actives/reload_handgonne_skill :: onAfterUpdate  mod_hardened/api/hooks_early/skills/actives/reload_handgonne_skill.nut:13
+    hardened wraps        entity/tactical/actor :: checkMorale  mod_hardened/hooks/entity/tactical/actor.nut:10
+    hardened wraps        entity/tactical/actor :: onDamageReceived  mod_hardened/hooks/entity/tactical/actor.nut:119
+    hardened wraps        entity/tactical/actor :: onMovementFinish  mod_hardened/hooks/entity/tactical/actor.nut:278
+    hardened replaces     skills/actives/cascade_skill :: onUse  mod_hardened/hooks/skills/actives/cascade_skill.nut:33
+    hardened wraps        skills/actives/footwork :: onAfterUpdate  mod_hardened/hooks/skills/actives/footwork.nut:53
+    hardened replaces     skills/actives/hail_skill :: onUse  mod_hardened/hooks/skills/actives/hail_skill.nut:37
+    hardened wraps        skills/actives/quick_shot :: onAfterUpdate  mod_hardened/hooks/skills/actives/quick_shot.nut:19
+    hardened wraps        skills/actives/stab :: onAfterUpdate  mod_hardened/hooks/skills/actives/stab.nut:37
+    hardened replaces     skills/injury/dislocated_shoulder_injury :: onUpdate  mod_hardened/hooks/skills/injury/dislocated_shoulder_injury.nut:21
+
+## Mocks, temporary swaps and mentions of MV in comments
+    reforged mod_reforged/hitchance_overlay.nut:423  // Recalculates the properties of _actor with a Modular Vanilla preview update: like skill_container.update, but it
+    reforged mod_reforged/hitchance_overlay.nut:566  // _entity in Modular Vanilla's preview state, like MV_runBetweenPreviewUpdates. Everything is restored also
+    reforged mod_reforged/hitchance_overlay.nut:616  // Change and switcheroo various things so that the hit-chance calculations
+    reforged mod_reforged/hitchance_overlay.nut:625  // Switcheroo the entity's getTile function to return the destination tile
+    reforged mod_reforged/hitchance_overlay.nut:697  // Between the two preview updates we must clean up all the switcheroos and other
+    reforged mod_reforged/hooks/ai/tactical/agents/military_melee_agent.nut:5  // Switcheroo our RF_KnightAnointed to Knight because vanilla  sets some
+    reforged mod_reforged/hooks/contracts/contract.nut:80  // Have to switcheroo the last entered town because contract.start()
+    reforged mod_reforged/hooks/contracts/contract.nut:85  // TODO: Find a proper fix for this that does not require switcheroo on updateActiveContract.
+    reforged mod_reforged/hooks/contracts/contract.nut:87  // We switcheroo updateActiveContract to do nothing during the fake start,
+    reforged mod_reforged/hooks/contracts/contract.nut:97  // We switcheroo getTile of the player to return the tile of the contract's home, because vanilla assumes
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:477  // Switcheroo CurrentProperties to BaseProperties because the original getFatigueMax
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:502  // Switcheroo getFaction to return None so that the generic vanilla faction check
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:509  // Have to get the actual table in order to switcheroo functions inside the class
+    reforged mod_reforged/hooks/entity/tactical/actor.nut:520  killerTable.getFaction = getFaction; // Revert the getFaction switcheroo
+    reforged mod_reforged/hooks/entity/tactical/player.nut:82  // so we temporarily switcheroo the CurrentProperties to get our desired values
+    reforged mod_reforged/hooks/entity/world/settlement.nut:242  // Have to switcheroo the last entered town because contract.start() often needs
+    reforged mod_reforged/hooks/entity/world/settlements/buildings/tavern_building.nut:40  // Switcheroo so that we only change the global 'buildTextFromTemplate' when used by the Tavern Building
+    reforged mod_reforged/hooks/factions/faction_manager.nut:54  // Switcheroo to allow the castle helmet faction to also appear
+    reforged mod_reforged/hooks/factions/faction_manager.nut:65  // Revert Switcheroo
+    reforged mod_reforged/hooks/items/weapons/named/named_weapon.nut:31  // are strict and throw in such a case. So we switcheroo it to 0 and writeI8 later.
+    reforged mod_reforged/hooks/mods/mod_dpf/classes/perk_tree.nut:41  // so we temporarily switcheroo the CurrentProperties to get our desired values
+    reforged mod_reforged/hooks/skills/actives/knock_back.nut:4  // Switcheroo to prevent vanilla skill from gaining hitchance from shield expert
+    reforged mod_reforged/hooks/skills/actives/knock_back.nut:10  p.IsSpecializedInShields = oldValue;	// Revert Switcheroo
+    reforged mod_reforged/hooks/skills/actives/knock_back.nut:17  // Switcheroo to prevent vanilla skill from gaining hitchance from shield expert
+    reforged mod_reforged/hooks/skills/actives/knock_back.nut:23  _properties.IsSpecializedInShields = oldValue;	// Revert Switcheroo
+    reforged mod_reforged/hooks/skills/effects/shellshocked_effect.nut:20  // Switcheroo removeSelf because we don't want the onAdded() logic to
+    reforged mod_reforged/hooks/skills/skill_container.nut:68  // Modular Vanilla function
+    reforged mod_reforged/hooks/ui/screens/tooltip/tooltip_events.nut:335  // For base, can't use entity.getInitiative() with switcheroo on CurrentProperties
+    reforged mod_reforged/hooks/ui/screens/tooltip/tooltip_events.nut:345  // Switcheroo CurrentProperties to BaseProperties to get base value because entity.getHitpointsMax() uses CurrentProperties
+    reforged mod_reforged/hooks/ui/screens/tooltip/tooltip_events.nut:355  // Switcheroo CurrentProperties to BaseProperties to get base value because entity.getFatigueMax() uses CurrentProperties
+    reforged scripts/entity/tactical/enemies/rf_zombie_orc.nut:629  // Switcheroo the add function to prevent any skills e.g. perks
+    reforged scripts/scenarios/world/rf_old_swordmaster_scenario.nut:139  ::World.Assets.updateLook(100); // Eventually we should implement a more robust player party look system in Modular Vanilla
+    reforged scripts/skills/perks/perk_rf_dynamic_duo_abstract.nut:189  // sacrifice events of the Davkul Cultists origin before the fix in Modular Vanilla, so older saves may contain it.
+    reforged scripts/skills/perks/perk_rf_fresh_and_furious.nut:114  // Modular Vanilla function
+    reforged scripts/skills/perks/perk_rf_rebuke.nut:78  // Modular Vanilla function
+    reforged scripts/skills/perks/perk_rf_vigorous_assault.nut:64  // Switcheroo NumTilesMoved so that the bonus calculation functions give desired result during previewing
+    hardened mod_hardened/api/hooks/ai/world/orders/mercenary_order.nut:7  local mockObject = ::Hardened.mockFunction(::Math, "min", function( _a, _b ) {
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:81  local mockObject = ::Hardened.mockFunction(this, "checkMorale", function( _change, _difficulty, _type = ::Const.MoraleCheckType.Default, _showIconBeforeMoraleIcon = "", _
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:137  this.__recoverHitpointsSwitcheroo(_newHitpoints - currentHitpoints);
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:304  // Switcheroo of CurrentProperties so that function calls, which work off of that, return the correct value
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:350  // Switcheroo of CurrentProperties so that function calls, which work off of that, return the correct value
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:598  local mockObject = ::Hardened.mockFunction(::Tactical.getHighlighter(), "addOverlayIcon", function( _icon, _tile, _x, _y ) {
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:752  q.__recoverHitpointsSwitcheroo <- function( _hitpointsToRecover )
+    hardened mod_hardened/api/hooks/entity/tactical/actor.nut:762  // We do a switcheroo on the log function from the combat log to prevent the very next attempt of Vanilla to produce their own combat log for hitpoints recovered
+    hardened mod_hardened/api/hooks/entity/tactical/enemies/zombie.nut:10  local mockObject = ::Hardened.mockFunction(::Time, "scheduleEvent", function( _timeUnit, _time, _function, _data ) {
+    hardened mod_hardened/api/hooks/entity/tactical/enemies/zombie.nut:29  local mockObject = ::Hardened.mockFunction(::Time, "scheduleEvent", function( _timeUnit, _time, _function, _data ) {
+    hardened mod_hardened/api/hooks/entity/tactical/human.nut:10  local mockIsUndeadScourge = ::Hardened.mockFunction(::World.FactionManager, "isUndeadScourge", function() {
+    hardened mod_hardened/api/hooks/entity/tactical/human.nut:30  mockObject = ::Hardened.mockFunction(this, "addSprite", function( _spriteName ) {
+    hardened mod_hardened/api/hooks/entity/tactical/tactical_entity_manager.nut:33  local mockObject = ::Hardened.mockFunction(::Time, "scheduleEvent", function( _timeUnit, _time, _function, _data ) {
+    hardened mod_hardened/api/hooks/entity/world/entity_manager.nut:28  local mockObject = ::Hardened.mockFunction(::Math, "min", function( _a, _b ) {
+    hardened mod_hardened/api/hooks/entity/world/entity_manager.nut:31  // For performance reasons, we only actually switcheroo the names in here
+    hardened mod_hardened/api/hooks/entity/world/location.nut:40  // Switcheroo of this.m.Resources to apply our new global difficulty multiplier in a dynamic way
+    hardened mod_hardened/api/hooks/factions/faction.nut:66  // Switcheroo of contract array and last contract time, to make vanilla checks about those always pass
+    hardened mod_hardened/api/hooks/items/item.nut:13  // We switcheroo BuildingPriceMult and MedicalPriceMult to disable cases where vanilla applies them selectively, as we want to apply them consistently
+    hardened mod_hardened/api/hooks/items/item.nut:52  // We switcheroo BuildingPriceMult and MedicalPriceMult to disable cases where vanilla applies them selectively, as we want to apply them consistently
+    hardened mod_hardened/api/hooks/items/weapons/ranged_weapon_hooks.nut:262  // We switcheroo the setLoaded to prevent vanilla from always pre-loading loaded weapons at the start of every fight
+    hardened mod_hardened/api/hooks/items/weapons/ranged_weapon_hooks.nut:283  // We switcheroo setLoaded and IsLoaded to prevent any vanilla logic from loading or unloading this weapon during onCombatFinished
+    hardened mod_hardened/api/hooks/items/weapons/weapon.nut:8  // That's why we do a switcheroo here and briefly switch out the member variable with the Weight we want vanilla do display
+    hardened mod_hardened/api/hooks/items/weapons/weapon.nut:46  // Switcheroo because the vanilla function accesses the StaminaModifier variable directly instead of using the getter function
+    hardened mod_hardened/api/hooks/skills/skill.nut:10  // Modular Vanilla Temp Variables
+    hardened mod_hardened/api/hooks/skills/skill.nut:37  // Switcheroo value of MV_HitChanceMax, to apply our new character property
+    hardened mod_hardened/api/hooks/skills/skill.nut:139  // Modular Vanilla Events
+    hardened mod_hardened/api/hooks/skills/skill.nut:148  // Switcheroo value of MV_HitChanceMax, to apply our new character property
+    hardened mod_hardened/api/hooks/skills/skill.nut:220  // Switcheroo to make the isAffordable() and isOnCooldown() check always pass
+    hardened mod_hardened/api/hooks/states/world_state.nut:16  local mockObject = ::Hardened.mockFunction(::World.Assets.getOrigin(), "getID", function() {
+    hardened mod_hardened/api/hooks/states/world_state.nut:17  if (::Hardened.getFunctionCaller(1) == "showCombatDialog")	// 1 as argument because within mockFunctions, there is an additional function inbetween us and our caller
+    hardened mod_hardened/api/hooks_early/items/item.nut:183  mockObject = ::Hardened.mockFunction(::Sound, "play", function( _soundFile, _volume = 1.0, _pos = null, _pitch = 1.0 ) {
+    hardened mod_hardened/api/hooks_early/skills/actives/throw_fire_bomb_skill.nut:16  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/ai/tactical/behavior.nut:12  // Attacks are already covered by ModularVanillas hook of queryTargetValue
+    hardened mod_hardened/hooks/ai/tactical/behaviors/ai_attack_splitshield.nut:7  local mockObject = ::Hardened.mockFunction(_entity.getItems(), "getItemAtSlot", function( _slotType ) {
+    hardened mod_hardened/hooks/ai/tactical/behaviors/ai_attack_swallow_whole.nut:5  local mockObject = ::Hardened.mockFunction(this.getAgent(), "getKnownOpponents", function() {
+    hardened mod_hardened/hooks/ai/tactical/behaviors/ai_attack_swallow_whole.nut:6  if (::Hardened.getFunctionCaller(1) == "onEvaluate")	// 1 as argument because within mockFunctions, there is an additional function inbetween us and our caller
+    hardened mod_hardened/hooks/ai/tactical/behaviors/ai_retreat.nut:19  // Switcheroo to prevent the lindwurm head from checking its tail when that tail does not exist anymore
+    hardened mod_hardened/hooks/ai/tactical/behaviors/ai_retreat.nut:58  local mockObject = ::Hardened.mockFunction(_entity, "getFaction", function() {
+    hardened mod_hardened/hooks/config/character.nut:35  {	// Modular Vanilla
+    hardened mod_hardened/hooks/config/character.nut:36  ::Const.Combat.MV_HeadshotInjuryThresholdMult = 1.0;	// Modular Vanilla: 1.25
+    hardened mod_hardened/hooks/config/character.nut:127  ::Const.Corpse.HD_CorpseTouched <- 0;	// Used during resurrection to prevent recursions from usage of mockFunction
+    hardened mod_hardened/hooks/config/tactical_entity_common.nut:8  mockObject = ::Hardened.mockFunction(_entity, "onDamageReceived", function( _attacker, _skill, _hitInfo ) {
+    hardened mod_hardened/hooks/contracts/contract.nut:138  //		We return a strongref to the Contracts object, as the weakref ::World.Contracts sometimes became null during the mockFunction calls
+    hardened mod_hardened/hooks/contracts/contract.nut:176  // Create a mock behavior for mockFunction, which does not execute the mocked function, but records each call to it in _calls instead
+    hardened mod_hardened/hooks/contracts/contract.nut:180  /// @return function which can be passed as _mockedBehavior to ::Hardened.mockFunction
+    hardened mod_hardened/hooks/contracts/contract.nut:208  mocks.push(::Hardened.mockFunction(target, entry.Name, contract.HD_createCallRecorder(calls, target, entry.Name)));
+    hardened mod_hardened/hooks/contracts/contracts/escort_caravan_contract.nut:72  // We switcheroo getProduce, so that vanilla doesnt add its wares items to the caravan. Instead we want to have control over them being added
+    hardened mod_hardened/hooks/contracts/contracts/escort_caravan_contract.nut:76  // We switcheroo getResources, to prevent the escorted caravan party from scaling with world difficulty
+    hardened mod_hardened/hooks/contracts/contracts/escort_caravan_contract.nut:121  local mockStartScriptedCombat = ::Hardened.mockFunction(::World.Contracts, "startScriptedCombat", function( _properties = null, _isPlayerInitiated = true, _isCombatantsVi
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:46  // We do a switcheroo, so we can fetch the true uncapped hitchance value
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:124  // We switcheroo the values of the BodyPartNames to also include the current Hitpoints,
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:131  local mockObject = ::Hardened.mockFunction(this, "kill", function(_killer = null, _skill = null, _fatalityType = ::Const.FatalityType.None, _silent = false) {
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:334  local mockObject = ::Hardened.mockFunction(this, "checkMorale", function( _change, _difficulty, _type = ::Const.MoraleCheckType.Default, _showIconBeforeMoraleIcon = "", _
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:426  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:441  // Switcheroo of DamageMinimum, to apply additional
+    hardened mod_hardened/hooks/entity/tactical/actor.nut:565  mockObject = ::Hardened.mockFunction(this, "addSprite", function( _spriteName ) {
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_highwayman.nut:10  // Switcheroo the RF_BanditHighwayman ID into that of HD_BanditKiller, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_highwayman.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_marauder_tough.nut:10  // Switcheroo the RF_BanditMarauder ID into that of HD_BanditMarauder, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_marauder_tough.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_outlaw.nut:10  // Switcheroo the RF_BanditOutlaw ID into that of HD_BanditRobber, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_outlaw.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_pillager_tough.nut:10  // Switcheroo the RF_BanditPillager ID into that of HD_BanditVandal, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_pillager_tough.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_raider_tough.nut:10  // Switcheroo the BanditRaider ID into that of HD_BanditPillager, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_raider_tough.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_vandal.nut:10  // Switcheroo the RF_BanditVandal ID into that of HD_BanditScoundrel, to make Reforged assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/npcs/bandits/rf_bandit_vandal.nut:11  // We must do this via switcheroo, so that the name assignment works correctly
+    hardened mod_hardened/hooks/entity/tactical/npcs/goblins/goblin_wolfrider.nut:44  mockObject = ::Hardened.mockFunction(::Tactical, "spawnEntity", function(...) {
+    hardened mod_hardened/hooks/entity/tactical/npcs/goblins/goblin_wolfrider.nut:65  mockObject = ::Hardened.mockFunction(::Tactical, "spawnEntity", function(...) {
+    hardened mod_hardened/hooks/entity/tactical/npcs/nobles/rf_herald.nut:18  // Switcheroo of addSprite so that we add our custom surcoat directly after the vanilla one
+    hardened mod_hardened/hooks/entity/tactical/npcs/nobles/rf_heralds_bodyguard.nut:24  // Switcheroo of addSprite so that we add our custom rf_helmet_adornment directly after the vanilla helmet_damage
+    hardened mod_hardened/hooks/entity/tactical/npcs/orcs/orc_young_low.nut:7  // Switcheroo the OrcYoung ID into that of HD_OrcYoung, to make the base class assign the ID, that we want
+    hardened mod_hardened/hooks/entity/tactical/player.nut:186  // Switcheroo to prevent the vanilla implementation from calling updateVisibility for the next tile, before we are actually there
+    hardened mod_hardened/hooks/entity/tactical/player.nut:218  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/entity/tactical/player.nut:236  // As a solution we briefly switcheroo how that function works by redirecting it into the getStamina from currentProperties
+    hardened mod_hardened/hooks/entity/tactical/tactical_entity_manager.nut:30  local mockObject = ::Hardened.mockFunction(::Sound, "setAmbience", function( ... ) {
+    hardened mod_hardened/hooks/entity/world/location.nut:114  local mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/entity/world/locations/rf_bandit_fort_location.nut:14  mockObject = ::Hardened.mockFunction(this, "dropTreasure", function( _num, _items, _lootTable ) {
+    hardened mod_hardened/hooks/entity/world/player_party.nut:5  local mockObject = ::Hardened.mockFunction(this, "addSprite", function( _spriteName ) {
+    hardened mod_hardened/hooks/entity/world/world_entity.nut:20  // Switcheroo of NeutralColor, so that world factions, who are close to becoming hostile to the player, are colored in a new yellow-ish color
+    hardened mod_hardened/hooks/entity/world/world_entity.nut:46  local mockObjectMinf = ::Hardened.mockFunction(::Math, "minf", function( _first, _second ) {
+    hardened mod_hardened/hooks/factions/actions/defend_citystate_action.nut:15  local mockObject = ::Hardened.mockFunction(_faction, "spawnEntity", function(...) {
+    hardened mod_hardened/hooks/factions/actions/defend_military_action.nut:15  local mockObject = ::Hardened.mockFunction(_faction, "spawnEntity", function(...) {
+    hardened mod_hardened/hooks/factions/actions/move_troops_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the noble difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/patrol_area_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the CityState difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/patrol_roads_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the noble difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/send_caravan_action.nut:4  // We switcheroo this.m.Start.m.Resources for southern caravans, to make them spawn with less resources
+    hardened mod_hardened/hooks/factions/actions/send_caravan_action.nut:13  // We switcheroo getProduce, so that vanilla doesnt add its wares items to the caravan. Instead we want to have control over them being added
+    hardened mod_hardened/hooks/factions/actions/send_citystate_army_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the CityState difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/send_citystate_holysite_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the CityState difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/send_military_army_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the noble difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/send_military_holysite_action.nut:4  // We do a switcheroo of Hardened.Global.WorldScalingBase, to briefly apply the noble difficulty bonus
+    hardened mod_hardened/hooks/factions/actions/send_supplies_action.nut:4  // We switcheroo getProduce, so that vanilla doesnt add its wares items to the caravan. Instead we want to have control over them being added
+    hardened mod_hardened/hooks/items/armor/armor.nut:40  // We switcheroo the Name, adding the current condition to it, so that the combat log will include the condition of the armor piece before the hit
+    hardened mod_hardened/hooks/items/helmets/helmet.nut:49  // We switcheroo the Name, adding the current condition to it, so that the combat log will include the condition of the armor piece before the hit
+    hardened mod_hardened/hooks/items/weapons/named/named_weapon.nut:5  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/items/weapons/weapon.nut:81  // We switcheroo the lowerCondition function so that the Vanilla call will not cause it to trigger
+    hardened mod_hardened/hooks/items/weapons/weapon.nut:152  local mockObject = ::Hardened.mockFunction(actor, "isHiddenToPlayer", function() {
+    hardened mod_hardened/hooks/mapgen/templates/tactical/patches/patch_forest.nut:6  local mockObject = ::Hardened.mockFunction(::MapGen, "get", function( _tileName ) {
+    hardened mod_hardened/hooks/mapgen/templates/tactical/patches/patch_forest_leaves.nut:6  local mockObject = ::Hardened.mockFunction(::MapGen, "get", function( _tileName ) {
+    hardened mod_hardened/hooks/skills/actives/break_free_skill.nut:30  // Switcheroo, because __original, clamps the value to never exceed 100. We dont want chance being lost to that
+    hardened mod_hardened/hooks/skills/actives/crush_armor.nut:4  // Switcheroo to prevent vanilla to incorporate Hammer Mastery into armor damage calculations
+    hardened mod_hardened/hooks/skills/actives/crush_armor.nut:19  // Switcheroo to prevent vanilla to incorporate Hammer Mastery into armor damage calculations
+    hardened mod_hardened/hooks/skills/actives/demolish_armor_skill.nut:8  // Switcheroo to prevent vanilla to incorporate Hammer Mastery into armor damage calculations
+    hardened mod_hardened/hooks/skills/actives/disarm_skill.nut:30  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/fire_handgonne_skill.nut:9  local mockObject = ::Hardened.mockFunction(this.getContainer(), "add", function( _skillToAdd ) {
+    hardened mod_hardened/hooks/skills/actives/gruesome_feast.nut:12  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/hook.nut:30  mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/actives/hook.nut:40  mockObjectGetHitchance = ::Hardened.mockFunction(this, "getHitchance", function( _targetEntity ) {
+    hardened mod_hardened/hooks/skills/actives/knock_back.nut:17  mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/actives/knock_back.nut:27  mockObjectGetHitchance = ::Hardened.mockFunction(this, "getHitchance", function( _targetEntity ) {
+    hardened mod_hardened/hooks/skills/actives/reload_handgonne_skill.nut:1  // The modular vanilla hook for this perk is being sniped in
+    hardened mod_hardened/hooks/skills/actives/repel.nut:30  mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/actives/repel.nut:40  mockObjectGetHitchance = ::Hardened.mockFunction(this, "getHitchance", function( _targetEntity ) {
+    hardened mod_hardened/hooks/skills/actives/rf_command_skill.nut:92  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/rf_flaming_arrows_skill.nut:59  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/rf_net_pull_skill.nut:21  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/rf_throw_grave_chill_bomb_skill.nut:36  mockObject = ::Hardened.mockFunction(::getroottable(), "new", function( _script ) {
+    hardened mod_hardened/hooks/skills/actives/serpent_hook_skill.nut:9  actor.getCurrentProperties().IsRooted = false;	// We switcheroo this property, because Snakes are now allowed to use serpent hook even while rooted
+    hardened mod_hardened/hooks/skills/actives/shoot_bolt.nut:15  local mockObject = ::Hardened.mockFunction(this.getContainer(), "add", function( _skillToAdd ) {
+    hardened mod_hardened/hooks/skills/actives/shoot_stake.nut:15  local mockObject = ::Hardened.mockFunction(this.getContainer(), "add", function( _skillToAdd ) {
+    hardened mod_hardened/hooks/skills/actives/slash_lightning.nut:64  // Switcheroo of IsAttack, so that the lightning damage is considered non-attack damage is is not mitigated by Nimble and such
+    hardened mod_hardened/hooks/skills/actives/throw_dirt_skill.nut:7  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/actives/throw_spear_skill.nut:29  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/effects/charmed_effect.nut:49  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/effects/dodge_effect.nut:112  // Switcheroo of CurrentProperties, so that dodge is taking into account the most up-to-date initiative values from the current update cycle
+    hardened mod_hardened/hooks/skills/effects/drums_of_war_effect.nut:4  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/effects/hex_master_effect.nut:27  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/effects/rf_frostbound_effect.nut:24  local mockObject = ::Hardened.mockFunction(::Tactical.EventLog, "logEx", function( _text ) {
+    hardened mod_hardened/hooks/skills/effects/spider_poison_effect.nut:66  mockObject = ::Hardened.mockFunction(this.getContainer().getActor(), "onDamageReceived", function( _attacker, _skill, _hitInfo ) {
+    hardened mod_hardened/hooks/skills/injury/injury.nut:23  local mockObject = ::Hardened.mockFunction(::World.Retinue, "hasFollower", function( _id ) {
+    hardened mod_hardened/hooks/skills/injury/injury.nut:41  local mockObject = ::Hardened.mockFunction(::World.Retinue, "hasFollower", function( _id ) {
+    hardened mod_hardened/hooks/skills/injury/injury.nut:57  // We switcheroo the medicine, to be always enough for one healing, so that vanilla always displays the amount of days left for healing
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bolster.nut:61  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:27  this.m.Temp_InjuryMockObject = ::Hardened.mockFunction(_targetEntity, "MV_applyInjury", function(_skill, _hitInfo) {
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:48  // We save the modular vanilla reference in a temporary shorter variable for readability
+    hardened mod_hardened/hooks/skills/perks/perk_rf_bone_breaker.nut:59  // Now we run the modularVannilla function MV_applyInjury to atually apply an injury on the target
+    hardened mod_hardened/hooks/skills/perks/perk_rf_death_dealer.nut:64  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_exploit_opening.nut:101  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_formidable_approach.nut:121  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_fresh_and_furious.nut:77  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_hybridization.nut:64  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_kingfisher.nut:173  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_phalanx.nut:80  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_rattle.nut:16  // Modular Vanilla functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_supporter.nut:2  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_sweeping_strikes.nut:70  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_swift_stabs.nut:68  // Switcheroo of SoundOnUse file, because at a distance of 2 tiles we lunge first, which makes a different sound
+    hardened mod_hardened/hooks/skills/perks/perk_rf_swift_stabs.nut:74  // Revert switcheroo
+    hardened mod_hardened/hooks/skills/perks/perk_rf_unstoppable.nut:110  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/perks/perk_rf_wear_them_down.nut:25  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/racial/alp_racial.nut:73  // Switcheroo of IsRooted property, so that we can find out, if IsRooted was the deciding factor to making Fade usable
+    hardened mod_hardened/hooks/skills/skill.nut:21  local mockObject = ::Hardened.mockFunction(::Tactical.EventLog, "log", function( _text ) {
+    hardened mod_hardened/hooks/skills/skill.nut:98  mockObject = ::Hardened.mockFunction(_info.TileHit, "spawnDetail", function(...) {
+    hardened mod_hardened/hooks/skills/skill.nut:114  // Modular Vanilla Functions
+    hardened mod_hardened/hooks/skills/skill.nut:124  mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/skill.nut:143  // We switcheroo CombatDifficulty to be any value other than 0 in order to disable the vanilla hidden hitchance/defense bonus granted by playing on easy
+    hardened mod_hardened/hooks/skills/skill.nut:161  mockObjectRand = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/skill.nut:194  aboutToRollObject = ::Hardened.mockFunction(::Const.Tactical.Common, "getBlockedTiles", function( _userTile, _targetTile, _userFaction ) {
+    hardened mod_hardened/hooks/skills/skill.nut:201  rollMockObject = ::Hardened.mockFunction(::Math, "rand", function(...) {
+    hardened mod_hardened/hooks/skills/skill.nut:210  chanceMockObject = ::Hardened.mockFunction(::Math, "ceil", function( _value ) {
+    hardened mod_hardened/hooks/skills/skill.nut:476  // We switcheroo ExpandedSkillTooltips to false, so that MSU does not add their damage types, because we add those now within our tag system
+    hardened mod_hardened/hooks/states/tactical_state.nut:50  // Switcheroo initNextRound to prevent vanilla from ex
+    hardened mod_hardened/hooks/states/tactical_state.nut:118  if (!this.m.IsExitingToMenu)	// In vanilla this function ends early so we don't apply our switcheroo
+    hardened mod_hardened/hooks/states/world/asset_manager.nut:252  // We switcheroo it to an invalid value so that Vanilla does not apply its own hard-coded assets
+    hardened mod_hardened/hooks/states/world_state.nut:123  // Switcheroo, to prevent vanilla from cancelling auto-combat from nearby parties, while collecting the combat properties
+    hardened mod_hardened/hooks/states/world_state.nut:285  // This Switcheroo Hook is tricky because Locations will spawn their entire defender lineup during this function if they haven't before.
+    hardened mod_hardened/hooks/states/world_state.nut:295  local mockObjectMinf = ::Hardened.mockFunction(::Math, "minf", function( _first, _second ) {
+    hardened mod_hardened/hooks/states/world_state.nut:347  // Switcheroo of the stun timer so that previously stunned world entities remain stunned
+    hardened mod_hardened/hooks/ui/screens/character/character_screen.nut:55  local mockObject = ::Hardened.mockFunction(_data.sourceItem, "playInventorySound", function( _eventType ) {
+    hardened mod_hardened/hooks/ui/screens/tooltip/modules/tooltip.nut:4  ::Const.Faction.Player = 1;		// Revert Switcheroo from tactical_state
+    hardened mod_hardened/hooks_afterhooks/contracts/templates/negotiation_templates.nut:6  local mockObject = ::Hardened.mockFunction(::World.Retinue, "hasFollower", function( _id ) {
+    hardened mod_hardened/hooks_last/skill.nut:5  // Switcheroo of this.m.Container to attach this skill to the dummy player, if its not attached to anything
+    hardened mod_hardened/hooks_last/snipe_hooks.nut:16  // Completely Revert Modular Vanilla Handgonne Reload Hook: Remove hard-coded AP discount as that is now moved into the crossbow perk
+    hardened mod_hardened/hooks_last/turn_sequence_bar.nut:1  // This needs to be in HookLast, because we need to apply our changes after ModularVanilla does its HookVeryLate changes to turn sequence bar
+    hardened mod_hardened/hooks_last/turn_sequence_bar.nut:3  // This needs to be hooked during VeryLate, because of a ModularVanilla Pseudo-Overwrite
+    hardened mod_hardened/msu/msu_colorize.nut:9  // Switcheroo of colors, because MSU will always use the darker tooltip-colors for text coloring, but the darker eventbackgrounds need a lighter color
+    hardened scripts/!mods_preload/main_hardened.nut:193  /// @info when calling this from within a mockFunction, you must use 1 as argument because there is an additional function inbetween us and our caller there
+    hardened scripts/!mods_preload/main_hardened.nut:233  ///			You must declared the variable for the mockObject in the line before you initiative it with the mockFunction return value, if you want to use mockObject.original in
+    hardened scripts/!mods_preload/main_hardened.nut:234  ::Hardened.mockFunction <- function( _object, _functionName, _mockedBehavior )
+    hardened scripts/!mods_preload/main_hardened.nut:240  ::logError("Hardened: mockFunction cannot mock '" + _functionName + "' because the passed _object is null");
+    hardened scripts/!mods_preload/main_hardened.nut:244  ::logError("Hardened: mockFunction cannot mock '" + _functionName + "' because the passed _object is a weakRef which is no longer valid");
+    hardened scripts/!mods_preload/main_hardened.nut:256  // Since isIn for instances of classes returns true, we need to get the class right away, so that mockFunction works correctly
+    hardened scripts/scenarios/tactical/scenario_hd_black_monolith.nut:37  local mockObject = ::Hardened.mockFunction(::Const.World.Common, "addTroop", function( _party, _troop, _updateStrength = true, _minibossify = 0 ) {
+    hardened scripts/scenarios/tactical/scenario_hd_goblin_city.nut:52  local mockObject = ::Hardened.mockFunction(::Const.World.Common, "addTroop", function( _party, _troop, _updateStrength = true, _minibossify = 0 ) {
+    hardened scripts/scenarios/tactical/scenario_hd_watermill.nut:38  local mockObject = ::Hardened.mockFunction(::Const.World.Common, "addTroop", function( _party, _troop, _updateStrength = true, _minibossify = 0 ) {
+    hardened scripts/skills/effects/hd_feral_rage_effect.nut:161  // Modular Vanilla Functions
+    hardened scripts/skills/effects/hd_rebuke_effect.nut:89  // Modular Vanilla Functions
+    hardened scripts/skills/items/hd_skill_ignore_accessory_effect.nut:12  // Modular Vanilla Functions
+    hardened scripts/skills/perks/perk_hd_one_with_the_shield.nut:85  // Modular Vanilla Functions
+    hardened scripts/skills/perks/perk_hd_parry.nut:117  // Modular Vanilla Functions
+    hardened scripts/skills/perks/perk_hd_set_up.nut:33  mockObject = ::Hardened.mockFunction(::Tactical.TurnSequenceBar, "convertEntityToUIData", function( _entity, _isLastEntity = false ) {

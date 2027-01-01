@@ -1,0 +1,37 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 4 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 900 s ==
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... RELOADED
+   ... NOTE
+   ... FACT
+   ... COMBAT_ENDED
+   ... DONE
+== Run took 28 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (14 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=1 menu=0 world=1 tactical=0
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_anatomists::facts anatomists morale after loading
+[BBTEST] RELOADED
+[BBTEST] FACT origin after loading: scenario.anatomists
+[BBTEST] NOTE after loading: forbidden states of the first bro: base 2, current 0, mood 6
+[BBTEST] COMBAT_READY map=695523073
+[BBTEST] FACT anatomists: confident bros at the start of the battle 3 of 3
+[BBTEST] COMBAT_ENDED
+[BBTEST] PASS review_anatomists::facts anatomists morale after loading
+[BBTEST] DONE pass=1 fail=0
+== RESULT: OK pass=1 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 20 mod(s)
+   restored 17 savegame file(s), removed 1 new savegame(s)

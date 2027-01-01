@@ -1,0 +1,187 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... COMBAT_READY
+   ... COMBAT_ENDED
+   ... PASS
+   ... RUN
+   ... PASS
+   ... STARTING_COMBAT
+   ... RUN
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... NOTE
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ! the game shows an error popup: Error: A critical exception occured. See the logfile for more details.
+   screenshot: D:\Modding\BattleBrothers\bb-testing\runs\20261231-203307\screenshots\crash.png
+== Run took 78 s ==
+== Script errors (3, 3 distinct) ==
+-- Errors in mod_modular_vanilla (1 distinct) --
+[20:34:22] Core: Script Stacktrace:
+    Function: acall -> NATIVE : -1
+    Function: asyncCall -> mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut : 21
+    Function: -> test_runner_tests/review_b2.nut : 267
+    Function: -> test_runner/runner.nut : 238
+    Function: -> test_runner/runner.nut : 269
+    Function: -> test_runner/runner.nut : 268
+    Function: -> test_runner/runner.nut : 151
+    Function: -> test_runner/tactical.nut : 68
+    Function: -> test_runner/runner.nut : 326
+    Function: -> test_runner/runner.nut : 31
+-- Errors elsewhere (2 distinct) --
+[20:34:22] Core: A critical exception occured.
+[20:34:22] Core: Modules & Application Stacktrace:
+== Test runner (87 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=20 menu=1 world=6 tactical=13
+[BBTEST] PHASE menu
+[BBTEST] RUN review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] FACT G5-11: categories afterwards: Sword, One-Handed
+[BBTEST] PASS review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] FACT A5-2: calls: first visit with an event 0, second visit 1, with a contract callback 0
+[BBTEST] PASS review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] RUN review_b2::A5-4 a trait that is listed twice
+[BBTEST] FACT A5-4: errors 1, the index 'getActor' does not exist
+[BBTEST] NOTE A5-4: after 5 bros
+[BBTEST] PASS review_b2::A5-4 a trait that is listed twice
+[BBTEST] RUN review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] COMBAT_READY map=127527121
+[BBTEST] COMBAT_ENDED
+[BBTEST] FACT A5-6: onCombatFinished 1, events that ran 0
+[BBTEST] NOTE A5-6: MV_onWorldEntitySpawned calls 0
+[BBTEST] PASS review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] RUN review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] FACT G5-2: order when a settlement is entered: event updateSituations updateRoster updateShop
+[BBTEST] PASS review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] RUN review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] FACT G5-3: event calls 1, alive false, tile not queried, getTile() crashed the game in run b2-mv-1
+[BBTEST] PASS review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] RUN review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] FACT G5-4: first roll with the same seed: list built 82717, list cached 124411, without the getter 124411
+[BBTEST] PASS review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-1 turn start after a round alone in the bar
+[BBTEST] FAIL review_b2::A3-1 turn start after a round alone in the bar: the index 'skill' does not exist
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-2 invalid click drops the preview
+[BBTEST] FACT A3-2: setting true: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing true
+[BBTEST] FACT A3-2: setting true: after an invalid click: still selected true, preview AP 9, preview fatigue 0
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] FACT A3-2: setting false: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] FACT A3-2: setting false: after an invalid click: still selected true, preview AP 9, preview fatigue 0
+[BBTEST] NOTE A3-2: isPreviewing false
+[BBTEST] PASS review_b2::A3-2 invalid click drops the preview
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-3 costs that the skill bar sees in a preview (MV only)
+[BBTEST] FAIL review_b2::A3-3 costs that the skill bar sees in a preview (MV only): the index 'skill' does not exist
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-4 removing the selected skill
+[BBTEST] FACT A3-4: setting true: action state after the weapon is gone: (null : 0x00000000), selected (null : 0x00000000)
+[BBTEST] FACT A3-4: setting false: action state after the weapon is gone: 2, selected actives.slash
+[BBTEST] PASS review_b2::A3-4 removing the selected skill
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-5 preview below 0 (MV only)
+[BBTEST] FAIL review_b2::A3-5 preview below 0 (MV only): the index 'skill' does not exist
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-3 G3-4 what a preview leaves behind (MV only)
+[BBTEST] FAIL review_b2::G3-3 G3-4 what a preview leaves behind (MV only): the index 'skill' does not exist
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-7 nested preview (MV only)
+[BBTEST] FAIL review_b2::G3-7 nested preview (MV only): the index 'skill' does not exist
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+== Screenshots (1) ==
+D:\Modding\BattleBrothers\bb-testing\runs\20261231-203307\screenshots\crash.png
+== Not finished: crashed ==
+Running test: review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+Popup (closed): Error: A critical exception occured. See the logfile for more details.
+    
+    The program will now terminate.
+    
+    Stacktrace:
+    + Function: acall() - File: NATIVE:-1
+    + Function: asyncCall() - File: mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:21
+    + Function: <Unknown>() - File: test_runner_tests/review_b2.nut:267
+    + Function: <Unknown>() - File: test_runner/runner.nut:238
+    + Function: <Unknown>() - File: test_runner/runner.nut:269
+    + Function: <Unknown>() - File: test_runner/runner.nut:268
+    + Function: <Unknown>() - File: test_runner/runner.nut:151
+    + Function: <Unknown>() - File: test_runner/tactical.nut:68
+    + Function: <Unknown>() - File: test_runner/runner.nut:326
+    + Function: <Unknown>() - File: test_runner/runner.nut:31
+Last log rows:
+    [20:34:21] info Scene: Finished saving scene.
+    [20:34:21] debug SQ: WorldState::onHide
+    [20:34:21] debug Texture: Texture "gfx/object_0.png" (ID: 140) took up approximately 21845kb in video memory.
+    [20:34:21] debug Texture: Texture "gfx/detail.png" (ID: 173) took up approximately 10922kb in video memory.
+    [20:34:21] debug TacticalScene: Spawned Entity type "scripts/entity/tactical/enemies/bandit_thug" at (19,6).
+    [20:34:21] debug Texture: Texture "gfx/orientation_overlay.png" (ID: 189) took up approximately 2048kb in video memory.
+    [20:34:21] debug TacticalScene: Spawned Entity type "scripts/entity/tactical/enemies/bandit_thug" at (19,5).
+    [20:34:21] debug SQ: INFO: Next round issued: 1
+    [20:34:21] debug Resource: Started loading Resource Package "Temporary Tactical Resources".
+    [20:34:21] debug SQ: Turn started for Hilmar
+    [20:34:22] info SQ: [BBTEST] COMBAT_READY map=745223720
+    [20:34:22] info SQ: [BBTEST] RUN review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+    [20:34:22] critical Core: A critical exception occured.
+    [20:34:22] critical Core: Modules & Application Stacktrace:
+    [20:34:22] critical Core: Script Stacktrace:
+== RESULT: NOT FINISHED (crashed after reaching the main menu) ==
+== Restoring mods and savegames of the run ==
+   restored 20 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

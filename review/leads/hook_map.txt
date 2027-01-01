@@ -1,0 +1,390 @@
+# Hooks of Modular Vanilla
+
+  52 adds
+  10 overrides one of MV's own functions
+  81 replaces vanilla: cost conversion in actives
+  32 replaces vanilla: substantial
+  62 wraps
+
+## adds: 52
+scripts/entity/tactical/actor :: resetPreview  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:71  -
+scripts/entity/tactical/actor :: isPreviewing  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:81  -
+scripts/entity/tactical/actor :: getPreviewSkill  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:87  -
+scripts/entity/tactical/actor :: getPreviewMovement  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:93  -
+scripts/entity/tactical/actor :: getCostsPreview  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:99  -
+scripts/entity/tactical/actor :: MV_calcArmorDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:107  -
+scripts/entity/tactical/actor :: MV_calcHitpointsDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:134  -
+scripts/entity/tactical/actor :: MV_calcFatigueDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:162  -
+scripts/entity/tactical/actor :: MV_getFatalityType  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:171  -
+scripts/entity/tactical/actor :: MV_onInjuryReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:194  -
+scripts/entity/tactical/actor :: MV_selectInjury  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:210  -
+scripts/entity/tactical/actor :: MV_applyInjury  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:245  -
+scripts/entity/tactical/actor :: MV_onBeforeDeathConfirmed  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:260  -
+scripts/entity/tactical/actor :: MV_checkMoraleOnDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:287  -
+scripts/entity/tactical/actor :: MV_checkMoraleOnMovementFinish  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:543  -
+scripts/entity/tactical/actor :: MV_isMoraleCheckValid  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:728  -
+scripts/entity/tactical/actor :: MV_getMoraleCheckThreat  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:769  -
+scripts/entity/tactical/actor :: MV_getMoraleCheckSupport  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:787  -
+scripts/entity/tactical/player :: MV_getStrengthRaw  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:6  -
+scripts/entity/tactical/player :: MV_getStrength  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:13  -
+scripts/entity/tactical/player :: MV_getMaxStartingTraits  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:20  -
+scripts/entity/tactical/player :: MV_addTraits  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:28  -
+scripts/entity/world/player_party :: MV_getEmptyBroStrength  [hook]  mod_modular_vanilla/hooks/entity/world/player_party.nut:42  -
+scripts/items/item :: getBaseItemFields  [hook]  mod_modular_vanilla/hooks/items/item.nut:7  -
+scripts/items/item :: setValuesBeforeRandomize  [hook]  mod_modular_vanilla/hooks/items/item.nut:13  -
+scripts/items/item :: randomizeValues  [hook]  mod_modular_vanilla/hooks/items/item.nut:25  -
+scripts/scenarios/world/starting_scenario :: MV_getPlayerPartyStrengthMult  [hook]  mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:4  -
+scripts/scenarios/world/starting_scenario :: MV_onWorldEntitySpawned  [hook]  mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:12  -
+scripts/scenarios/world/starting_scenario :: MV_onLocationEntered  [hook]  mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:19  -
+scripts/skills/skill :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:60  -
+scripts/skills/skill :: MV_getDamageRegular  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:67  -
+scripts/skills/skill :: MV_getDamageArmor  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:80  -
+scripts/skills/skill :: MV_getDamageDirect  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:93  -
+scripts/skills/skill :: MV_getDiversionChance  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:101  -
+scripts/skills/skill :: MV_getDiversionTarget  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:125  -
+scripts/skills/skill :: MV_printAttackToLog  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:140  -
+scripts/skills/skill :: MV_getShieldBonus  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:181  -
+scripts/skills/skill :: MV_getHitchance  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:209  -
+scripts/skills/skill :: MV_onAttackEntityHit  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:271  -
+scripts/skills/skill :: MV_onAttackEntityMissed  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:321  -
+scripts/skills/skill :: MV_onAttackRolled  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:420  -
+scripts/skills/skill :: MV_doAttackShake  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:437  -
+scripts/skills/skill :: getQueryTargetValueMult  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:679  -
+scripts/skills/skill :: onCostsPreview  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:684  -
+scripts/skills/skill_container :: MV_doPreviewUpdate  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:10  -
+scripts/skills/skill_container :: MV_runBetweenPreviewUpdates  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:34  -
+scripts/skills/skill_container :: getQueryTargetValueMult  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:45  -
+scripts/skills/skill_container :: onCostsPreview  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:63  -
+scripts/skills/skill_container :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:79  -
+scripts/states/tactical_state :: MV_getCurrentHitInfo  [hook]  mod_modular_vanilla/hooks/states/tactical_state.nut:13  -
+scripts/states/tactical_state :: MV_getCurrentAttackInfo  [hook]  mod_modular_vanilla/hooks/states/tactical_state.nut:25  -
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: MV_doCostsPreview  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:153  -
+
+## overrides one of MV's own functions: 10
+scripts/entity/tactical/enemies/lindwurm_tail :: MV_onInjuryReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut:15  -  (takes __original, never calls it)
+scripts/items/armor/named/named_armor :: getBaseItemFields  [hook]  mod_modular_vanilla/hooks/items/armor/named/named_armor.nut:3  -
+scripts/items/helmets/named/named_helmet :: getBaseItemFields  [hook]  mod_modular_vanilla/hooks/items/helmets/named/named_helmet.nut:3  -
+scripts/items/shields/named/named_shield :: getBaseItemFields  [hook]  mod_modular_vanilla/hooks/items/shields/named/named_shield.nut:3  -
+scripts/items/weapons/named/named_weapon :: getBaseItemFields  [hook]  mod_modular_vanilla/hooks/items/weapons/named/named_weapon.nut:3  -
+scripts/skills/effects/indomitable_effect :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/effects/indomitable_effect.nut:4  -
+scripts/skills/effects/riposte_effect :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/effects/riposte_effect.nut:4  -
+scripts/skills/effects/shieldwall_effect :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/effects/shieldwall_effect.nut:4  -
+scripts/skills/effects/spearwall_effect :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/effects/spearwall_effect.nut:4  -
+scripts/skills/traits/oath_of_camaraderie_trait :: MV_onMoraleStateChanged  [hook]  mod_modular_vanilla/hooks/skills/traits/oath_of_camaraderie_trait.nut:2  -
+
+## replaces vanilla: cost conversion in actives: 81
+see cost_conversion.md
+
+## replaces vanilla: substantial: 32
+scripts/entity/tactical/actor :: onDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:303  vanilla scripts/entity/tactical/actor.nut:1465
+scripts/entity/tactical/actor :: onMovementFinish  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:585  vanilla scripts/entity/tactical/actor.nut:2585
+scripts/entity/tactical/actor :: setMoraleState  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:659  vanilla scripts/entity/tactical/actor.nut:2845
+scripts/entity/tactical/actor :: checkMorale  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:797  vanilla scripts/entity/tactical/actor.nut:2885
+scripts/entity/tactical/enemies/lindwurm_tail :: getSkills  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut:9  vanilla scripts/entity/tactical/actor.nut:116
+scripts/entity/tactical/enemies/lindwurm_tail :: onDamageReceived  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut:23  vanilla scripts/entity/tactical/enemies/lindwurm_tail.nut:182
+scripts/entity/tactical/player :: setStartValuesEx  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:70  vanilla scripts/entity/tactical/player.nut:1945
+scripts/entity/tactical/player :: setMoraleState  [hook]  mod_modular_vanilla/hooks/entity/tactical/player.nut:113  vanilla scripts/entity/tactical/player.nut:1213
+scripts/entity/tactical/tactical_entity_manager :: update  [hook]  mod_modular_vanilla/hooks/entity/tactical/tactical_entity_manager.nut:5  vanilla scripts/entity/tactical/tactical_entity_manager.nut:499
+scripts/entity/world/player_party :: updateStrength  [hook]  mod_modular_vanilla/hooks/entity/world/player_party.nut:7  vanilla scripts/entity/world/player_party.nut:5
+scripts/items/item :: clearSkills  [hook]  mod_modular_vanilla/hooks/items/item.nut:36  vanilla scripts/items/item.nut:505
+scripts/items/weapons/named/named_estoc :: onEquip  [hook]  mod_modular_vanilla/hooks/items/weapons/named/named_estoc.nut:5  vanilla scripts/items/weapons/named/named_estoc.nut:37
+scripts/items/weapons/named/named_poleaxe :: onEquip  [hook]  mod_modular_vanilla/hooks/items/weapons/named/named_poleaxe.nut:5  vanilla scripts/items/weapons/named/named_poleaxe.nut:42
+scripts/skills/actives/cascade_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/cascade_skill.nut:16  vanilla scripts/skills/actives/cascade_skill.nut:69
+scripts/skills/actives/corpse_explosion_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/corpse_explosion_skill.nut:5  vanilla scripts/skills/actives/corpse_explosion_skill.nut:123
+scripts/skills/actives/fire_mortar_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/fire_mortar_skill.nut:5  vanilla scripts/skills/actives/fire_mortar_skill.nut:100
+scripts/skills/actives/fire_mortar_skill :: updateImpact  [hook]  mod_modular_vanilla/hooks/skills/actives/fire_mortar_skill.nut:30  vanilla scripts/skills/actives/fire_mortar_skill.nut:85
+scripts/skills/actives/geomancy_once_skill :: updateTiles  [hook]  mod_modular_vanilla/hooks/skills/actives/geomancy_once_skill.nut:5  vanilla scripts/skills/actives/geomancy_once_skill.nut:50  (takes __original, never calls it)
+scripts/skills/actives/hail_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/hail_skill.nut:21  vanilla scripts/skills/actives/hail_skill.nut:82
+scripts/skills/actives/lightning_storm_skill :: updateImpact  [hook]  mod_modular_vanilla/hooks/skills/actives/lightning_storm_skill.nut:5  vanilla scripts/skills/actives/lightning_storm_skill.nut:102
+scripts/skills/actives/lightning_storm_skill :: onImpact  [hook]  mod_modular_vanilla/hooks/skills/actives/lightning_storm_skill.nut:19  vanilla scripts/skills/actives/lightning_storm_skill.nut:149
+scripts/skills/actives/throw_acid_flask :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/throw_acid_flask.nut:14  vanilla scripts/skills/actives/throw_acid_flask.nut:111
+scripts/skills/actives/throw_daze_bomb_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/throw_daze_bomb_skill.nut:14  vanilla scripts/skills/actives/throw_daze_bomb_skill.nut:103
+scripts/skills/actives/throw_fire_bomb_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/throw_fire_bomb_skill.nut:14  vanilla scripts/skills/actives/throw_fire_bomb_skill.nut:109
+scripts/skills/actives/throw_holy_water :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/throw_holy_water.nut:14  vanilla scripts/skills/actives/throw_holy_water.nut:110
+scripts/skills/actives/throw_smoke_bomb_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/throw_smoke_bomb_skill.nut:14  vanilla scripts/skills/actives/throw_smoke_bomb_skill.nut:114
+scripts/skills/actives/voice_of_davkul_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/voice_of_davkul_skill.nut:4  vanilla scripts/skills/actives/voice_of_davkul_skill.nut:46
+scripts/skills/injury/dislocated_shoulder_injury :: onUpdate  [hook]  mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut:6  vanilla scripts/skills/injury/dislocated_shoulder_injury.nut:41
+scripts/skills/skill :: getFatigueCost  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:24  vanilla scripts/skills/skill.nut:372
+scripts/skills/skill :: getHitchance  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:264  vanilla scripts/skills/skill.nut:1262
+scripts/skills/skill :: attackEntity  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:462  vanilla scripts/skills/skill.nut:1317
+scripts/skills/skill :: onScheduledTargetHit  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:581  vanilla scripts/skills/skill.nut:1747
+
+## wraps: 62
+scripts/ai/tactical/behavior :: queryTargetValue  [hookTree]  mod_modular_vanilla/hooks/ai/tactical/behavior.nut:5  vanilla scripts/ai/tactical/behavior.nut:180
+scripts/entity/tactical/actor :: setActionPoints  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:9  vanilla scripts/entity/tactical/actor.nut:178
+scripts/entity/tactical/actor :: setFatigue  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:15  vanilla scripts/entity/tactical/actor.nut:214
+scripts/entity/tactical/actor :: setHitpointsPct  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:21  vanilla scripts/entity/tactical/actor.nut:162
+scripts/entity/tactical/actor :: onSkillsUpdated  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:27  vanilla scripts/entity/tactical/actor.nut:1918
+scripts/entity/tactical/actor :: updateOverlay  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:33  vanilla scripts/entity/tactical/actor.nut:823
+scripts/entity/tactical/actor :: setDirty  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:39  vanilla scripts/entity/tactical/actor.nut:795
+scripts/entity/tactical/actor :: generateCorpse  [hookTree]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:49  vanilla scripts/entity/tactical/actor.nut:1830
+scripts/entity/tactical/actor :: updateVisibility  [hook]  mod_modular_vanilla/hooks/entity/tactical/actor.nut:1048  -
+scripts/entity/tactical/enemies/direwolf_high :: create  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/direwolf_high.nut:5  vanilla scripts/entity/tactical/enemies/direwolf_high.nut:8
+scripts/entity/tactical/enemies/goblin_wolfrider :: onFactionChanged  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/goblin_wolfrider.nut:6  vanilla scripts/entity/tactical/goblin.nut:180
+scripts/entity/tactical/enemies/hyena_high :: create  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/hyena_high.nut:5  vanilla scripts/entity/tactical/enemies/hyena_high.nut:8
+scripts/entity/tactical/enemies/lindwurm_tail :: kill  [hook]  mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut:56  vanilla scripts/entity/tactical/enemies/lindwurm_tail.nut:474
+scripts/entity/world/location :: onEnter  [hook]  mod_modular_vanilla/hooks/entity/world/location.nut:5  vanilla scripts/entity/world/location.nut:319
+scripts/entity/world/settlements/buildings/tavern_building :: onSettlementEntered  [hook]  mod_modular_vanilla/hooks/entity/world/settlements/buildings/tavern_building.nut:5  vanilla scripts/entity/world/settlements/buildings/tavern_building.nut:220
+scripts/entity/world/settlements/buildings/tavern_building :: getRumor  [hook]  mod_modular_vanilla/hooks/entity/world/settlements/buildings/tavern_building.nut:16  vanilla scripts/entity/world/settlements/buildings/tavern_building.nut:251
+scripts/entity/world/settlements/buildings/tavern_building :: onDeserialize  [hook]  mod_modular_vanilla/hooks/entity/world/settlements/buildings/tavern_building.nut:28  vanilla scripts/entity/world/settlements/buildings/tavern_building.nut:664
+scripts/factions/actions/build_goblin_camp_action :: getTileToSpawnLocation  [hook]  mod_modular_vanilla/hooks/factions/actions/build_goblin_camp_action.nut:8  vanilla scripts/factions/faction_action.nut:191
+scripts/items/item :: create  [hookTree]  mod_modular_vanilla/hooks/items/item.nut:58  vanilla scripts/items/item.nut:603
+scripts/items/item :: setValuesBeforeRandomize  [hookTree]  mod_modular_vanilla/hooks/items/item.nut:72  -
+scripts/items/item :: onEquip  [hookTree]  mod_modular_vanilla/hooks/items/item.nut:91  vanilla scripts/items/item.nut:614
+scripts/items/weapons/named/named_weapon :: setValuesBeforeRandomize  [hook]  mod_modular_vanilla/hooks/items/weapons/named/named_weapon.nut:39  -
+scripts/scenarios/world/anatomists_scenario :: onInit  [hookTree]  mod_modular_vanilla/hooks/scenarios/world/anatomists_scenario.nut:3  vanilla scripts/scenarios/world/starting_scenario.nut:75
+scripts/scenarios/world/anatomists_scenario :: onHired  [hookTree]  mod_modular_vanilla/hooks/scenarios/world/anatomists_scenario.nut:12  vanilla scripts/scenarios/world/starting_scenario.nut:87
+scripts/scenarios/world/starting_scenario :: onInit  [hookTree]  mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut:31  vanilla scripts/scenarios/world/starting_scenario.nut:75
+scripts/skills/actives/aimed_shot :: onItemSet  [hook]  mod_modular_vanilla/hooks/skills/actives/aimed_shot.nut:16  vanilla scripts/skills/actives/aimed_shot.nut:6
+scripts/skills/actives/assault_skill :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/assault_skill.nut:19  vanilla scripts/skills/actives/assault_skill.nut:105
+scripts/skills/actives/assault_skill :: setImpaleInfo  [hook]  mod_modular_vanilla/hooks/skills/actives/assault_skill.nut:30  vanilla scripts/skills/actives/assault_skill.nut:175
+scripts/skills/actives/charm_skill :: onVerifyTarget  [hook]  mod_modular_vanilla/hooks/skills/actives/charm_skill.nut:5  vanilla scripts/skills/skill.nut:942
+scripts/skills/actives/charm_skill :: onDeath  [hook]  mod_modular_vanilla/hooks/skills/actives/charm_skill.nut:15  vanilla scripts/skills/actives/charm_skill.nut:157
+scripts/skills/actives/cleave :: addResources  [hook]  mod_modular_vanilla/hooks/skills/actives/cleave.nut:14  vanilla scripts/skills/actives/cleave.nut:48
+scripts/skills/actives/gash_skill :: addResources  [hook]  mod_modular_vanilla/hooks/skills/actives/gash_skill.nut:14  vanilla scripts/skills/actives/gash_skill.nut:83
+scripts/skills/actives/quick_shot :: onItemSet  [hook]  mod_modular_vanilla/hooks/skills/actives/quick_shot.nut:16  vanilla scripts/skills/skill.nut:817
+scripts/skills/actives/shoot_bolt :: create  [hook]  mod_modular_vanilla/hooks/skills/actives/shoot_bolt.nut:2  vanilla scripts/skills/actives/shoot_bolt.nut:11
+scripts/skills/actives/shoot_bolt :: softReset  [hook]  mod_modular_vanilla/hooks/skills/actives/shoot_bolt.nut:27  -
+scripts/skills/actives/shoot_stake :: softReset  [hook]  mod_modular_vanilla/hooks/skills/actives/shoot_stake.nut:17  -
+scripts/skills/actives/slash_lightning :: addResources  [hook]  mod_modular_vanilla/hooks/skills/actives/slash_lightning.nut:14  vanilla scripts/skills/actives/slash_lightning.nut:69
+scripts/skills/actives/slash_lightning :: onUse  [hook]  mod_modular_vanilla/hooks/skills/actives/slash_lightning.nut:23  vanilla scripts/skills/actives/slash_lightning.nut:114
+scripts/skills/actives/split_shield :: onItemSet  [hook]  mod_modular_vanilla/hooks/skills/actives/split_shield.nut:14  vanilla scripts/skills/skill.nut:817
+scripts/skills/actives/whip_skill :: addResources  [hook]  mod_modular_vanilla/hooks/skills/actives/whip_skill.nut:14  vanilla scripts/skills/actives/whip_skill.nut:48
+scripts/skills/effects/ancient_priest_potion_effect :: onUpdate  [hook]  mod_modular_vanilla/hooks/skills/effects/ancient_priest_potion_effect.nut:2  vanilla scripts/skills/skill.nut:850
+scripts/skills/injury/dislocated_shoulder_injury :: onAfterUpdate  [hook]  mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut:18  vanilla scripts/skills/skill.nut:854
+scripts/skills/skill :: onRemoved  [hookTree]  mod_modular_vanilla/hooks/skills/skill.nut:8  vanilla scripts/skills/skill.nut:834
+scripts/skills/skill :: getCostString  [hook]  mod_modular_vanilla/hooks/skills/skill.nut:694  vanilla scripts/skills/skill.nut:519
+scripts/skills/skill_container :: collectGarbage  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:99  vanilla scripts/skills/skill_container.nut:173
+scripts/skills/skill_container :: onTurnEnd  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:107  vanilla scripts/skills/skill_container.nut:667
+scripts/skills/skill_container :: onWaitTurn  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:115  vanilla scripts/skills/skill_container.nut:692
+scripts/skills/skill_container :: onCombatFinished  [hook]  mod_modular_vanilla/hooks/skills/skill_container.nut:123  vanilla scripts/skills/skill_container.nut:894
+scripts/skills/traits/insecure_trait :: onUpdate  [hook]  mod_modular_vanilla/hooks/skills/traits/insecure_trait.nut:2  vanilla scripts/skills/skill.nut:850
+scripts/skills/traits/oath_of_valor_trait :: onUpdate  [hook]  mod_modular_vanilla/hooks/skills/traits/oath_of_valor_trait.nut:2  vanilla scripts/skills/traits/oath_of_valor_trait.nut:42
+scripts/states/tactical_state :: executeEntityTravel  [hook]  mod_modular_vanilla/hooks/states/tactical_state.nut:42  vanilla scripts/states/tactical_state.nut:1519
+scripts/states/tactical_state :: executeEntitySkill  [hook]  mod_modular_vanilla/hooks/states/tactical_state.nut:50  vanilla scripts/states/tactical_state.nut:1553
+scripts/states/tactical_state :: onFinish  [hook]  mod_modular_vanilla/hooks/states/tactical_state.nut:60  vanilla scripts/states/tactical_state.nut:274
+scripts/ui/screens/character/character_screen :: helper_isActionAllowed  [hook]  mod_modular_vanilla/hooks/ui/screens/character/character_screen.nut:2  vanilla scripts/ui/screens/character/character_screen.nut:2156
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: create  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:9  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:154
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: onEntityEntersFirstSlot  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:38  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:996
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: onEntityEnteredFirstSlotFully  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:58  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:1037
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextRound  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:69  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:320
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextTurn  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:79  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:387
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextTurnBecauseOfWait  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:93  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:444
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: setActiveEntityCostsPreview  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:105  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:650
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: resetActiveEntityCostsPreview  [hook]  mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:160  vanilla scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:714
+
+## Functions that MV and other mods both hook
+scripts/entity/tactical/actor :: updateOverlay
+    MV       hookTree wraps        mod_modular_vanilla/hooks/entity/tactical/actor.nut:33
+    hardened hook     wraps        mod_hardened/hooks/entity/tactical/actor.nut:418
+scripts/entity/tactical/actor :: setDirty
+    MV       hookTree wraps        mod_modular_vanilla/hooks/entity/tactical/actor.nut:39
+    reforged hook     wraps        mod_reforged/hooks/entity/tactical/actor.nut:152
+    hardened hook     replaces     mod_hardened/hooks_early/entity/tactical/actor.nut:5
+scripts/entity/tactical/actor :: generateCorpse
+    MV       hookTree wraps        mod_modular_vanilla/hooks/entity/tactical/actor.nut:49
+    hardened hookTree wraps        mod_hardened/api/hooks/entity/tactical/actor.nut:797
+scripts/entity/tactical/actor :: MV_calcHitpointsDamageReceived
+    MV       hook     adds         mod_modular_vanilla/hooks/entity/tactical/actor.nut:134
+    hardened hook     wraps        mod_hardened/hooks/entity/tactical/actor.nut:427
+scripts/entity/tactical/actor :: MV_selectInjury
+    MV       hook     adds         mod_modular_vanilla/hooks/entity/tactical/actor.nut:210
+    reforged hook     replaces     mod_reforged/hooks/entity/tactical/actor.nut:282
+scripts/entity/tactical/actor :: onDamageReceived
+    MV       hook     replaces     mod_modular_vanilla/hooks/entity/tactical/actor.nut:303
+    hardened hook     wraps        mod_hardened/hooks/entity/tactical/actor.nut:119
+scripts/entity/tactical/actor :: onMovementFinish
+    MV       hook     replaces     mod_modular_vanilla/hooks/entity/tactical/actor.nut:585
+    msu      hook     wraps        msu/hooks/entity/tactical/actor.nut:13
+    reforged hook     wraps        mod_reforged/hooks/experimental_modules/ai_agent_fixes.nut:263
+    reforged hook     wraps        mod_reforged/hooks/experimental_modules/onAnySkillExecutedFully.nut:462
+    hardened hook     wraps        mod_hardened/api/hooks/entity/tactical/actor.nut:66
+    hardened hook     wraps        mod_hardened/api/hooks/entity/tactical/actor.nut:73
+    hardened hook     wraps        mod_hardened/hooks/entity/tactical/actor.nut:278
+scripts/entity/tactical/actor :: setMoraleState
+    MV       hook     replaces     mod_modular_vanilla/hooks/entity/tactical/actor.nut:659
+    hardened hook     wraps        mod_hardened/api/hooks/entity/tactical/actor.nut:145
+scripts/entity/tactical/actor :: checkMorale
+    MV       hook     replaces     mod_modular_vanilla/hooks/entity/tactical/actor.nut:797
+    reforged hook     wraps        mod_reforged/hooks/entity/tactical/actor.nut:128
+    hardened hook     wraps        mod_hardened/api/hooks/entity/tactical/actor.nut:36
+    hardened hook     wraps        mod_hardened/hooks/entity/tactical/actor.nut:10
+scripts/entity/tactical/enemies/lindwurm_tail :: kill
+    MV       hook     wraps        mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut:56
+    hardened hook     replaces     mod_hardened/hooks/entity/tactical/npcs/beasts/lindwurm_tail.nut:44
+scripts/entity/tactical/player :: MV_getStrengthRaw
+    MV       hook     adds         mod_modular_vanilla/hooks/entity/tactical/player.nut:6
+    hardened hook     replaces     mod_hardened/hooks/entity/tactical/player.nut:220
+scripts/entity/tactical/player :: MV_getMaxStartingTraits
+    MV       hook     adds         mod_modular_vanilla/hooks/entity/tactical/player.nut:20
+    reforged hook     replaces     mod_reforged/hooks/entity/tactical/player.nut:122
+scripts/entity/world/settlements/buildings/tavern_building :: getRumor
+    MV       hook     wraps        mod_modular_vanilla/hooks/entity/world/settlements/buildings/tavern_building.nut:16
+    reforged hook     wraps        mod_reforged/hooks/entity/world/settlements/buildings/tavern_building.nut:3
+    hardened hook     replaces     mod_hardened/api/hooks_early/entity/world/settlements/buildings/tavern_building.nut:8
+    hardened hook     wraps        mod_hardened/hooks/entity/world/settlements/buildings/tavern_building.nut:14
+scripts/items/item :: clearSkills
+    MV       hook     replaces     mod_modular_vanilla/hooks/items/item.nut:36
+    msu      hook     replaces     msu/hooks/items/item.nut:79
+scripts/items/item :: create
+    MV       hookTree wraps        mod_modular_vanilla/hooks/items/item.nut:58
+    hardened hookTree wraps        mod_hardened/api/hooks/items/item.nut:2
+scripts/items/shields/named/named_shield :: getBaseItemFields
+    MV       hook     replaces     mod_modular_vanilla/hooks/items/shields/named/named_shield.nut:3
+    reforged hook     wraps        mod_reforged/hooks/items/shields/named/named_shield.nut:2
+scripts/items/weapons/named/named_weapon :: getBaseItemFields
+    MV       hook     replaces     mod_modular_vanilla/hooks/items/weapons/named/named_weapon.nut:3
+    reforged hook     wraps        mod_reforged/hooks/items/weapons/named/named_weapon.nut:2
+    hardened hook     wraps        mod_hardened/hooks/items/weapons/named/named_weapon.nut:6
+scripts/skills/actives/aimed_shot :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/aimed_shot.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/aimed_shot.nut:43
+scripts/skills/actives/cascade_skill :: onUse
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/cascade_skill.nut:16
+    hardened hook     replaces     mod_hardened/hooks/skills/actives/cascade_skill.nut:33
+scripts/skills/actives/charm_skill :: onVerifyTarget
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/actives/charm_skill.nut:5
+    hardened hook     wraps        mod_hardened/hooks/skills/actives/charm_skill.nut:47
+scripts/skills/actives/footwork :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/footwork.nut:3
+    hardened hook     wraps        mod_hardened/hooks/skills/actives/footwork.nut:53
+scripts/skills/actives/hail_skill :: onUse
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/hail_skill.nut:21
+    hardened hook     replaces     mod_hardened/hooks/skills/actives/hail_skill.nut:37
+scripts/skills/actives/hook :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/hook.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/hook.nut:5
+scripts/skills/actives/impale :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/impale.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/impale.nut:5
+scripts/skills/actives/perforate_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/perforate_skill.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/perforate_skill.nut:60
+scripts/skills/actives/quick_shot :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/quick_shot.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/quick_shot.nut:43
+    hardened hook     wraps        mod_hardened/hooks/skills/actives/quick_shot.nut:19
+scripts/skills/actives/reap_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/reap_skill.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/reap_skill.nut:5
+scripts/skills/actives/reload_handgonne_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/reload_handgonne_skill.nut:3
+    hardened hook     replaces     mod_hardened/api/hooks_early/skills/actives/reload_handgonne_skill.nut:13
+scripts/skills/actives/repel :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/repel.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/repel.nut:5
+scripts/skills/actives/rupture :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/rupture.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/rupture.nut:20
+scripts/skills/actives/shieldwall :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/shieldwall.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/shieldwall.nut:43
+scripts/skills/actives/shoot_bolt :: create
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/actives/shoot_bolt.nut:2
+    hardened hook     wraps        mod_hardened/hooks/skills/actives/shoot_bolt.nut:2
+scripts/skills/actives/shoot_bolt :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/shoot_bolt.nut:13
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/shoot_bolt.nut:45
+scripts/skills/actives/shoot_stake :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/shoot_stake.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/shoot_stake.nut:44
+scripts/skills/actives/skewer_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/skewer_skill.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/skewer_skill.nut:38
+scripts/skills/actives/sling_stone_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/sling_stone_skill.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/sling_stone_skill.nut:29
+scripts/skills/actives/stab :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/stab.nut:3
+    hardened hook     wraps        mod_hardened/hooks/skills/actives/stab.nut:37
+scripts/skills/actives/strike_skill :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/strike_skill.nut:3
+    reforged hook     replaces     mod_reforged/hooks/skills/actives/strike_skill.nut:5
+scripts/skills/actives/throw_axe :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/throw_axe.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/throw_axe.nut:49
+scripts/skills/actives/throw_javelin :: onAfterUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/actives/throw_javelin.nut:3
+    reforged hook     wraps        mod_reforged/hooks/skills/actives/throw_javelin.nut:49
+scripts/skills/injury/dislocated_shoulder_injury :: onUpdate
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut:6
+    hardened hook     replaces     mod_hardened/hooks/skills/injury/dislocated_shoulder_injury.nut:21
+scripts/skills/injury/dislocated_shoulder_injury :: onAfterUpdate
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut:18
+    hardened hook     wraps        mod_hardened/hooks/skills/injury/dislocated_shoulder_injury.nut:23
+scripts/skills/skill :: onRemoved
+    MV       hookTree wraps        mod_modular_vanilla/hooks/skills/skill.nut:8
+    reforged hookTree wraps        mod_reforged/hooks/experimental_modules/ai_agent_fixes.nut:339
+scripts/skills/skill :: MV_getDamageRegular
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:67
+    hardened hook     wraps        mod_hardened/hooks/skills/skill.nut:119
+scripts/skills/skill :: MV_getDamageArmor
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:80
+    hardened hook     wraps        mod_hardened/hooks/skills/skill.nut:150
+scripts/skills/skill :: MV_getDiversionTarget
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:125
+    hardened hook     wraps        mod_hardened/hooks/skills/skill.nut:175
+scripts/skills/skill :: MV_getHitchance
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:209
+    hardened hook     wraps        mod_hardened/api/hooks/skills/skill.nut:146
+scripts/skills/skill :: MV_onAttackEntityMissed
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:321
+    hardened hook     wraps        mod_hardened/api/hooks/skills/skill.nut:140
+scripts/skills/skill :: MV_onAttackRolled
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill.nut:420
+    hardened hook     wraps        mod_hardened/hooks/skills/skill.nut:141
+scripts/skills/skill :: attackEntity
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/skill.nut:462
+    hardened hook     wraps        mod_hardened/api/hooks/skills/skill.nut:35
+scripts/skills/skill :: onScheduledTargetHit
+    MV       hook     replaces     mod_modular_vanilla/hooks/skills/skill.nut:581
+    hardened hook     wraps        mod_hardened/api/hooks/skills/skill.nut:62
+scripts/skills/skill :: getCostString
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/skill.nut:694
+    msu      hook     wraps        msu/hooks/skills/skill.nut:564
+scripts/skills/skill_container :: onCostsPreview
+    MV       hook     adds         mod_modular_vanilla/hooks/skills/skill_container.nut:63
+    reforged hook     wraps        mod_reforged/hooks/skills/skill_container.nut:70
+scripts/skills/skill_container :: onTurnEnd
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/skill_container.nut:107
+    msu      hook     replaces     msu/hooks/skills/skill_container.nut:420
+scripts/skills/skill_container :: onWaitTurn
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/skill_container.nut:115
+    msu      hook     replaces     msu/hooks/skills/skill_container.nut:426
+scripts/skills/skill_container :: onCombatFinished
+    MV       hook     wraps        mod_modular_vanilla/hooks/skills/skill_container.nut:123
+    msu      hook     replaces     msu/hooks/skills/skill_container.nut:523
+scripts/states/tactical_state :: executeEntityTravel
+    MV       hook     wraps        mod_modular_vanilla/hooks/states/tactical_state.nut:42
+    msu      hook     wraps        msu/hooks/states/tactical_state.nut:2
+scripts/states/tactical_state :: executeEntitySkill
+    MV       hook     wraps        mod_modular_vanilla/hooks/states/tactical_state.nut:50
+    msu      hook     wraps        msu/hooks/states/tactical_state.nut:8
+    reforged hook     wraps        mod_reforged/hooks/experimental_modules/onAnySkillExecutedFully.nut:488
+scripts/states/tactical_state :: onFinish
+    MV       hook     wraps        mod_modular_vanilla/hooks/states/tactical_state.nut:60
+    hardened hook     wraps        mod_hardened/hooks/states/tactical_state.nut:75
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: create
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:9
+    msu      hook     wraps        msu/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:2
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextRound
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:69
+    reforged hook     wraps        mod_reforged/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:20
+    hardened hook     wraps        mod_hardened/api/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:5
+    hardened hook     wraps        mod_hardened/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:11
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextTurn
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:79
+    reforged hook     wraps        mod_reforged/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:6
+    hardened hook     wraps        mod_hardened/api/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:11
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: initNextTurnBecauseOfWait
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:93
+    hardened hook     wraps        mod_hardened/api/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:33
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: setActiveEntityCostsPreview
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:105
+    msu      hook     wraps        msu/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:33
+    hardened hook     wraps        mod_hardened/hooks_last/turn_sequence_bar.nut:4
+scripts/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar :: resetActiveEntityCostsPreview
+    MV       hook     wraps        mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:160
+    msu      hook     wraps        msu/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:67
+    hardened hook     wraps        mod_hardened/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut:22
+    hardened hook     wraps        mod_hardened/hooks_last/turn_sequence_bar.nut:40

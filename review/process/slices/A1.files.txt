@@ -1,0 +1,4 @@
+mod_modular_vanilla/hooks/ai/tactical/behavior.nut
+mod_modular_vanilla/hooks/ai/tactical/behaviors/ai_attack_default.nut
+mod_modular_vanilla/hooks/config/tactical.nut
+mod_modular_vanilla/hooks/skills/skill.nut

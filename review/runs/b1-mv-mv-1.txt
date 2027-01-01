@@ -1,0 +1,109 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 4 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 900 s ==
+   ... STARTING_CAMPAIGN
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... NOTE
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... NOTE
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... PASS
+   ... DONE
+== Run took 76 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (63 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=9 menu=1 world=1 tactical=7
+[BBTEST] PHASE menu
+[BBTEST] RUN review_mv::TimeUnit can be swapped by a wrapper
+[BBTEST] NOTE TimeUnit: error=(null : 0x00000000), swapped=true, restored=true
+[BBTEST] PASS review_mv::TimeUnit can be swapped by a wrapper
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_mv::A2-7 forbidden states add up
+[BBTEST] NOTE A2-7: entries before=0, after two onInit=2
+[BBTEST] PASS review_mv::A2-7 forbidden states add up
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::A1-2 fallback for missing properties throws
+[BBTEST] NOTE A1-2: error=the index 'buildPropertiesForUse' does not exist, container busy afterwards=true
+[BBTEST] PASS review_mv::A1-2 fallback for missing properties throws
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::A1-3 diversion chance and diversion target disagree
+[BBTEST] NOTE A1-3: shown before=8, with a chance of 0=35, still astray 139 of 200
+[BBTEST] PASS review_mv::A1-3 diversion chance and diversion target disagree
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::A1-7 attack info when a shield is hit
+[BBTEST] NOTE A1-7: melee: shield hits=5, with attack info=5
+[BBTEST] NOTE A1-7: ranged: shield hits=5, with attack info=0
+[BBTEST] PASS review_mv::A1-7 attack info when a shield is hit
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::G1-1 attack info of the wrong attack while two arrows fly
+[BBTEST] NOTE G1-1: hits=13, with the info of another attack=4
+[BBTEST] PASS review_mv::G1-1 attack info of the wrong attack while two arrows fly
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::A2-1 injury of the tail lands in the wrong container
+[BBTEST] NOTE A2-1: injury.split_hand: in the tail's container=true, in the body's=false
+[BBTEST] NOTE G2-7: killing the dead tail again: error=the index 'get' does not exist
+[BBTEST] PASS review_mv::A2-1 injury of the tail lands in the wrong container
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::G2-1 a lifted ban still blocks the morale check of a bro
+[BBTEST] NOTE G2-1: Confident through checkMorale 0 of 30, through setMoraleState true
+[BBTEST] PASS review_mv::G2-1 a lifted ban still blocks the morale check of a bro
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_mv::G2-4 checkMorale returns true without a change
+[BBTEST] NOTE G2-4: returned true, morale state 1
+[BBTEST] PASS review_mv::G2-4 checkMorale returns true without a change
+[BBTEST] DONE pass=9 fail=0
+== RESULT: OK pass=9 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 20 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

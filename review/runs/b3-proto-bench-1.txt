@@ -1,0 +1,45 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\tests\proto\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... STARTING_COMBAT
+   ... RUN
+   ... BENCH
+   ... DONE
+== Run took 31 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (17 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=1 menu=0 world=0 tactical=1
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_b3::b3 bench actives
+[BBTEST] BENCH 0.455424 update with 12 actives, masteries false
+[BBTEST] BENCH 0.462726 update with 12 actives, masteries false
+[BBTEST] BENCH 0.456040 update with 12 actives, masteries false
+[BBTEST] BENCH 0.483270 update with 12 actives, masteries true
+[BBTEST] BENCH 0.482055 update with 12 actives, masteries true
+[BBTEST] BENCH 0.487774 update with 12 actives, masteries true
+[BBTEST] FACT b3 number of skills 28
+[BBTEST] PASS review_b3::b3 bench actives
+[BBTEST] DONE pass=1 fail=0
+== Timing (6) ==
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4554 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4627 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4560 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4833 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4821 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4878 ms/iteration (no baseline)
+== RESULT: OK pass=1 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

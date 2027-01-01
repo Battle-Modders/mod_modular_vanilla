@@ -1,0 +1,14 @@
+mod_modular_vanilla/hooks/config/character.nut
+mod_modular_vanilla/hooks/config/character_injuries.nut
+mod_modular_vanilla/hooks/entity/tactical/actor.nut
+mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut
+mod_modular_vanilla/hooks/scenarios/world/anatomists_scenario.nut
+mod_modular_vanilla/hooks/skills/effects/ancient_priest_potion_effect.nut
+mod_modular_vanilla/hooks/skills/effects/indomitable_effect.nut
+mod_modular_vanilla/hooks/skills/effects/riposte_effect.nut
+mod_modular_vanilla/hooks/skills/effects/shieldwall_effect.nut
+mod_modular_vanilla/hooks/skills/effects/spearwall_effect.nut
+mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut
+mod_modular_vanilla/hooks/skills/traits/insecure_trait.nut
+mod_modular_vanilla/hooks/skills/traits/oath_of_camaraderie_trait.nut
+mod_modular_vanilla/hooks/skills/traits/oath_of_valor_trait.nut

@@ -1,0 +1,110 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks + mod_reforged + mod_nested_tooltips + mod_dynamic_perks + mod_dynamic_spawns + mod_item_tables + mod_upd + mod_stack_based_skills ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+   mod_reforged from development (d430494 chore: bump version to 0.10.1 and assets to 0.1.6, built from export)
+== Building mod_reforged ==
+   mod_nested_tooltips from development (3fe8ee9 chore: bump version to 0.5.7, cached)
+   mod_dynamic_perks from development (4d05216 ci: add compile check and draft release workflows, cached)
+   mod_dynamic_spawns from development (2cc86b3 ci: add compile check and draft release workflows, cached)
+   mod_item_tables from development (ab22945 refactor: bump version to 0.1.3, cached)
+   mod_upd from main (142b407 refactor: bump version to 0.1.2, cached)
+   mod_stack_based_skills from main (b5bf81c ci: add compile check and draft release workflows, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_dynamic_perks.zip, mod_dynamic_spawns.zip, mod_item_tables.zip, mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_nested_tooltips.zip, mod_reforged.zip, mod_stack_based_skills.zip, mod_test_runner.zip, mod_upd.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 590 s ==
+   ... STARTING_CAMPAIGN
+   ... STARTING_COMBAT
+   ... RUN
+   ... BENCH
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... FACT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... FACT
+   ... BENCH
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... DONE
+== Run took 54 s ==
+== Script errors (3, 1 distinct) ==
+-- Errors elsewhere (1 distinct) --
+[23:06:26] SQ: Setting 'Expanded Skill Tooltips'' is locked and its value cannot be changed. Lock reason: Required by Reforged Mod (mod_reforged) (x3)
+== Test runner (53 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=4 menu=0 world=0 tactical=4
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b3::b3 bench actives
+[BBTEST] BENCH 0.859943 update with 12 actives, masteries false
+[BBTEST] BENCH 0.857458 update with 12 actives, masteries false
+[BBTEST] BENCH 0.861975 update with 12 actives, masteries false
+[BBTEST] BENCH 0.865262 update with 12 actives, masteries true
+[BBTEST] BENCH 0.871886 update with 12 actives, masteries true
+[BBTEST] BENCH 0.868842 update with 12 actives, masteries true
+[BBTEST] FACT b3 number of skills 42
+[BBTEST] PASS review_b3::b3 bench actives
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b3::b3 crossbow
+[BBTEST] FACT b3 scripts/items/weapons/heavy_crossbow: base item (null : 0x00000000), reload 5 AP, base value 5
+[BBTEST] FACT b3 scripts/items/weapons/named/named_crossbow: base item scripts/items/weapons/heavy_crossbow, reload 4 AP, base value 4
+[BBTEST] FACT b3 IsLoaded: named item false, new base item true, copied field false
+[BBTEST] PASS review_b3::b3 crossbow
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b3::b3 snapshot
+[BBTEST] FACT b3 before: melee defense 20, initiative 110, skills 36
+[BBTEST] FACT b3 inside the snapshot preview: melee defense 20, initiative 10
+[BBTEST] FACT b3 after the snapshot preview: melee defense 20, initiative 110, removing skill is garbage false
+[BBTEST] FACT b3 after the next update: melee defense 20, initiative 110, removing skill is there true
+[BBTEST] FACT b3 after today's preview: melee defense 4, initiative 110
+[BBTEST] FACT b3 after the next update: removing skill is there false
+[BBTEST] BENCH 0.402199 second preview update
+[BBTEST] BENCH 0.172874 snapshot and restore
+[BBTEST] BENCH 0.401054 second preview update
+[BBTEST] BENCH 0.174088 snapshot and restore
+[BBTEST] BENCH 0.395782 second preview update
+[BBTEST] BENCH 0.173965 snapshot and restore
+[BBTEST] FACT b3 snapshot: 34 skills, 71 tables, 2986 fields
+[BBTEST] PASS review_b3::b3 snapshot
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b3::b3 preview without swap
+[BBTEST] FACT b3 preview, today: calls to the UI [updateCostsPreview], cost seen by the UI's query [1], preview AP 5, cost afterwards 4
+[BBTEST] FACT b3 preview, proposal: calls to the UI [updateCostsPreview], cost seen by the UI's query [1], preview AP 8, cost afterwards 4
+[BBTEST] PASS review_b3::b3 preview without swap
+[BBTEST] DONE pass=4 fail=0
+== Timing (12) ==
+mod_modular_vanilla::update with 12 actives, masteries false: 0.8599 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.8575 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.8620 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.8653 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.8719 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.8688 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.4022 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.1729 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.4011 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.1741 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.3958 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.1740 ms/iteration (no baseline)
+== RESULT: FAILED pass=4 fail=0 errors=3 ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

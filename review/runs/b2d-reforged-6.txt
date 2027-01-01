@@ -1,0 +1,35 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks + mod_reforged + mod_nested_tooltips + mod_dynamic_perks + mod_dynamic_spawns + mod_item_tables + mod_upd + mod_stack_based_skills ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+   mod_reforged from development (628b255 fix: hit chance display button covering the flee button, cached)
+   mod_nested_tooltips from development (3fe8ee9 chore: bump version to 0.5.7, cached)
+   mod_dynamic_perks from development (4d05216 ci: add compile check and draft release workflows, cached)
+   mod_dynamic_spawns from development (2cc86b3 ci: add compile check and draft release workflows, cached)
+   mod_item_tables from development (ab22945 refactor: bump version to 0.1.3, cached)
+   mod_upd from main (142b407 refactor: bump version to 0.1.2, cached)
+   mod_stack_based_skills from main (b5bf81c ci: add compile check and draft release workflows, cached)
+== Framework: Modern Hooks ==
+== Staged 3 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_dynamic_perks.zip, mod_dynamic_spawns.zip, mod_item_tables.zip, mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_nested_tooltips.zip, mod_reforged.zip, mod_stack_based_skills.zip, mod_test_runner.zip, mod_upd.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... DONE
+== Run took 27 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (9 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=1 menu=0 world=1 tactical=0
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2d::G5-3 new campaign with the Old Swordmaster
+[BBTEST] FACT G5-3: campaign started without a crash, origin scenario.rf_old_swordmaster, seed RV5
+[BBTEST] PASS review_b2d::G5-3 new campaign with the Old Swordmaster
+[BBTEST] DONE pass=1 fail=0
+== RESULT: OK pass=1 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

@@ -1,0 +1,191 @@
+== Isolating: vanilla_baseline + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 3 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\tests\vanilla_baseline ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... MENU_READY
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... COMBAT_READY
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... FACT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RUN
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... FACT
+   ... SCREENSHOT
+   screenshot: D:\Modding\BattleBrothers\bb-testing\runs\20261231-203714\screenshots\wolfriders.png
+   ... RESTARTING_COMBAT
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... DONE
+== Run took 107 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (124 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=20 menu=1 world=6 tactical=13
+[BBTEST] PHASE menu
+[BBTEST] RUN review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] PASS review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] PASS review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] RUN review_b2::A5-4 a trait that is listed twice
+[BBTEST] FACT A5-4: errors 0, (null : 0x00000000)
+[BBTEST] NOTE A5-4: after 40 bros
+[BBTEST] PASS review_b2::A5-4 a trait that is listed twice
+[BBTEST] RUN review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] COMBAT_READY map=918046489
+[BBTEST] COMBAT_ENDED
+[BBTEST] FACT A5-6: onCombatFinished 1, events that ran 0
+[BBTEST] NOTE A5-6: MV_onWorldEntitySpawned calls 0
+[BBTEST] PASS review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] RUN review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] PASS review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] RUN review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] PASS review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+[BBTEST] RUN review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] PASS review_b2::G5-4 the list of backgrounds and the campaign seed (MV only)
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-1 turn start after a round alone in the bar
+[BBTEST] FACT A3-1: entities left in the round 1, in the battle 2, TurnPosition 0
+[BBTEST] FACT A3-1: next round: active is the bro true, turn starts 1, fatigue 25 (was 40), IsTurnStarted true
+[BBTEST] PASS review_b2::A3-1 turn start after a round alone in the bar
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-2 invalid click drops the preview
+[BBTEST] FACT A3-2: setting true: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing no MV
+[BBTEST] FACT A3-2: setting true: after an invalid click: still selected true, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing no MV
+[BBTEST] FACT A3-2: setting false: selected: AP 9, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing no MV
+[BBTEST] FACT A3-2: setting false: after an invalid click: still selected true, preview AP 5, preview fatigue 10
+[BBTEST] NOTE A3-2: isPreviewing no MV
+[BBTEST] PASS review_b2::A3-2 invalid click drops the preview
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-3 costs that the skill bar sees in a preview (MV only)
+[BBTEST] PASS review_b2::A3-3 costs that the skill bar sees in a preview (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-4 removing the selected skill
+[BBTEST] FACT A3-4: setting true: action state after the weapon is gone: 2, selected actives.slash
+[BBTEST] FACT A3-4: setting false: action state after the weapon is gone: 2, selected actives.slash
+[BBTEST] PASS review_b2::A3-4 removing the selected skill
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A3-5 preview below 0 (MV only)
+[BBTEST] PASS review_b2::A3-5 preview below 0 (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-3 G3-4 what a preview leaves behind (MV only)
+[BBTEST] PASS review_b2::G3-3 G3-4 what a preview leaves behind (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-7 nested preview (MV only)
+[BBTEST] PASS review_b2::G3-7 nested preview (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+[BBTEST] PASS review_b2::G3-6 other calls through the swapped JSHandle (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-1 armor in the battle preparation
+[BBTEST] FACT A5-1: BattlePreparation: Hood allowed
+[BBTEST] FACT A5-1: BattlePreparation: Arming Sword allowed
+[BBTEST] FACT A5-1: Ground: Hood refused: Item is not changable in battle.
+[BBTEST] FACT A5-1: Ground: Arming Sword allowed
+[BBTEST] PASS review_b2::A5-1 armor in the battle preparation
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-3 names of named items on an enemy
+[BBTEST] FACT A5-3: 64 items, without a name: named_estoc named_exesword named_poleaxe named_buckler_shield
+[BBTEST] PASS review_b2::A5-3 names of named items on an enemy
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::A5-5 allied wolfrider
+[BBTEST] FACT A5-5: PlayerAnimals, wound visible true, flipped: wolf=false wolf_head=false wolf_armor=false injury_body=false body=false head=false armor=false helmet=false
+[BBTEST] FACT A5-5: Enemy, wound visible true, flipped: wolf=false wolf_head=false wolf_armor=false injury_body=false body=false head=false armor=false helmet=false
+[BBTEST] SCREENSHOT wolfriders
+[BBTEST] PASS review_b2::A5-5 allied wolfrider
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G5-5 base item with a parent class of its own (MV only)
+[BBTEST] PASS review_b2::G5-5 base item with a parent class of its own (MV only)
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=745223720
+[BBTEST] RUN review_b2::G5-5 base item for an item without a parent class (MV only)
+[BBTEST] PASS review_b2::G5-5 base item for an item without a parent class (MV only)
+[BBTEST] DONE pass=20 fail=0
+== Screenshots (1) ==
+D:\Modding\BattleBrothers\bb-testing\runs\20261231-203714\screenshots\wolfriders.png
+== RESULT: OK pass=20 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 21 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

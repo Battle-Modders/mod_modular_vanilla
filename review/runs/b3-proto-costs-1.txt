@@ -1,0 +1,33 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\tests\proto\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+== Run took 21 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (0 lines) ==
+== Not finished: game exited ==
+Last log rows:
+    [23:02:48] info SQ: MSU registered Modern Hooks, version: 0.7.0
+    [23:02:48] info SQ: Executing queued function 3 [After: mod_msu] for Modular Vanilla (mod_modular_vanilla) version 0.9.4.
+    [23:02:48] info SQ: MSU registered Modular Vanilla, version: 0.9.4
+    [23:02:48] info SQ: -----------------Running queue bucket VeryLate-----------------
+    [23:02:48] info SQ: Executing queued function 4 [Before: mod_msu] for Modular Vanilla (mod_modular_vanilla) version 0.9.4.
+    [23:02:48] info SQ: Executing queued function 3 for Modding Standards & Utilities (MSU) (mod_msu) version 1.9.0.
+    [23:02:48] info SQ: -----------------Running queue bucket Last-----------------
+    [23:02:48] info SQ: Executing queued function 1 for Modern Hooks (mod_modern_hooks) version 0.7.0.
+    [23:02:48] info SQ: Executing queued function 1 for Test Runner (mod_test_runner) version 0.1.0.
+    [23:02:49] info SQ: Mod mod_msu (Modding Standards & Utilities (MSU)) is wrapping function isItemType in bb class scripts/items/item with more parameters, but the additional parameters are optional, so this is probably fine (used to be 1, wrapper returned function with 3)
+    [23:02:49] info SQ: Mod mod_msu (Modding Standards & Utilities (MSU)) is wrapping function isType in bb class scripts/skills/skill with more parameters, but the additional parameters are optional, so this is probably fine (used to be 1, wrapper returned function with 3)
+    [23:02:50] info SQ: -----------------Running queue bucket AfterHooks-----------------
+    [23:02:50] info SQ: Executing queued function 5 [Before: mod_msu] for Modular Vanilla (mod_modular_vanilla) version 0.9.4.
+    [23:02:50] info SQ: Executing queued function 4 for Modding Standards & Utilities (MSU) (mod_msu) version 1.9.0.
+    [23:02:50] info SQ: =================Finalized Hooks=================
+== RESULT: NOT FINISHED (game exited before reaching the main menu) ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

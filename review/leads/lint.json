@@ -1,0 +1,886 @@
+{
+  "notes": [],
+  "files": [
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/config/mod_modular_vanilla_config.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/ai/tactical/behavior.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/ai/tactical/behaviors/ai_attack_default.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/config/character.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/config/character_backgrounds.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/config/character_injuries.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/config/tactical.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/actor.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/enemies/direwolf_high.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/enemies/goblin_wolfrider.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/enemies/hyena_high.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/enemies/lindwurm_tail.nut",
+      "errorCount": 0,
+      "warningCount": 1,
+      "messages": [
+        {
+          "line": 15,
+          "column": 28,
+          "endLine": 15,
+          "endColumn": 38,
+          "severity": "warning",
+          "code": "hook-wrapper-original",
+          "message": "this wrapper of MV_onInjuryReceived never calls __original, so the function it wraps never runs (to replace MV_onInjuryReceived, write @() without the parameter)"
+        }
+      ]
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/player.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/tactical/tactical_entity_manager.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/world/location.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/world/player_party.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/entity/world/settlements/buildings/tavern_building.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/factions/actions/build_goblin_camp_action.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/armor/named/named_armor.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/helmets/named/named_helmet.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/item.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/shields/named/named_shield.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/weapons/named/named_estoc.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/weapons/named/named_poleaxe.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/items/weapons/named/named_weapon.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/native/World.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/scenarios/world/anatomists_scenario.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/scenarios/world/starting_scenario.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/aimed_shot.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/assault_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/bash.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/batter_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/cascade_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/censer_castigate_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/censer_strike.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/charm_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/chop.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/cleave.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/corpse_explosion_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/crumble_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/crush_armor.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/cudgel_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/deathblow_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/decapitate.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/demolish_armor_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/disarm_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/estoc_stab_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/execute_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/exesword_decapitate.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/fire_handgonne_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/fire_mortar_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/flail_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/footwork.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/gash_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/geomancy_once_skill.nut",
+      "errorCount": 0,
+      "warningCount": 1,
+      "messages": [
+        {
+          "line": 5,
+          "column": 20,
+          "endLine": 5,
+          "endColumn": 30,
+          "severity": "warning",
+          "code": "hook-wrapper-original",
+          "message": "this wrapper of updateTiles never calls __original, so the function it wraps never runs (to replace updateTiles, write @() without the parameter)"
+        }
+      ]
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/ghost_overhead_strike.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/ghost_split_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/ghost_swing_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/hail_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/hammer.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/hook.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/ignite_firelance_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/impale.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/knock_back.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/knock_out.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/knock_over_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/lash_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/lightning_storm_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/lunge_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/overhead_strike.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/perforate_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/pound.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/prong_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/puncture.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/quick_shot.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/reap_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/reload_bolt.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/reload_handgonne_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/repel.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/riposte.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/rotation.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/round_swing.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/rupture.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/shatter_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/shieldwall.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/shoot_bolt.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/shoot_stake.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/skewer_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/slash.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/slash_lightning.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/sling_stone_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/smite_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/spearwall.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/split.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/split_axe.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/split_man.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/split_shield.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/stab.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/strike_down_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/strike_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/swing.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/thresh.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_acid_flask.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_axe.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_balls.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_daze_bomb_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_fire_bomb_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_holy_water.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_javelin.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_net.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_smoke_bomb_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/throw_spear_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/thrust.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/voice_of_davkul_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/actives/whip_skill.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/effects/ancient_priest_potion_effect.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/effects/indomitable_effect.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/effects/riposte_effect.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/effects/shieldwall_effect.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/effects/spearwall_effect.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/injury/dislocated_shoulder_injury.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/skill.nut",
+      "errorCount": 0,
+      "warningCount": 6,
+      "messages": [
+        {
+          "line": 252,
+          "column": 9,
+          "endLine": 252,
+          "endColumn": 17,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'userTile' is never used"
+        },
+        {
+          "line": 479,
+          "column": 9,
+          "endLine": 479,
+          "endColumn": 15,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'astray' is assigned but never read"
+        },
+        {
+          "line": 513,
+          "column": 9,
+          "endLine": 513,
+          "endColumn": 16,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'defense' is never used"
+        },
+        {
+          "line": 514,
+          "column": 9,
+          "endLine": 514,
+          "endColumn": 24,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'levelDifference' is never used"
+        },
+        {
+          "line": 515,
+          "column": 9,
+          "endLine": 515,
+          "endColumn": 25,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'distanceToTarget' is never used"
+        },
+        {
+          "line": 637,
+          "column": 9,
+          "endLine": 637,
+          "endColumn": 25,
+          "severity": "warning",
+          "code": "unused-local",
+          "message": "local 'hasArmorHitSound' is never used"
+        }
+      ]
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/skill_container.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/traits/insecure_trait.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/traits/oath_of_camaraderie_trait.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/skills/traits/oath_of_valor_trait.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/states/tactical_state.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/tools/weak_table_ref.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/ui/screens/character/character_screen.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/hooks_helper.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/mod_modular_vanilla/mod_conflicts.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/scripts/!mods_preload/mod_modular_vanilla.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    },
+    {
+      "path": "src/mod_modular_vanilla/tests/build_goblin_camp_action.nut",
+      "errorCount": 0,
+      "warningCount": 0,
+      "messages": []
+    }
+  ],
+  "errorCount": 0,
+  "warningCount": 8
+}

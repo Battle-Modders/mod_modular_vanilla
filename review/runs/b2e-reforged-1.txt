@@ -1,0 +1,74 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks + mod_reforged + mod_nested_tooltips + mod_dynamic_perks + mod_dynamic_spawns + mod_item_tables + mod_upd + mod_stack_based_skills ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+   mod_reforged from development (628b255 fix: hit chance display button covering the flee button, cached)
+   mod_nested_tooltips from development (3fe8ee9 chore: bump version to 0.5.7, cached)
+   mod_dynamic_perks from development (4d05216 ci: add compile check and draft release workflows, cached)
+   mod_dynamic_spawns from development (2cc86b3 ci: add compile check and draft release workflows, cached)
+   mod_item_tables from development (ab22945 refactor: bump version to 0.1.3, cached)
+   mod_upd from main (142b407 refactor: bump version to 0.1.2, cached)
+   mod_stack_based_skills from main (b5bf81c ci: add compile check and draft release workflows, cached)
+== Framework: Modern Hooks ==
+== Staged 3 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_dynamic_perks.zip, mod_dynamic_spawns.zip, mod_item_tables.zip, mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_nested_tooltips.zip, mod_reforged.zip, mod_stack_based_skills.zip, mod_test_runner.zip, mod_upd.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... FACT
+   ! the game shows an error popup: Error: A critical exception occured. See the logfile for more details.
+   screenshot: D:\Modding\BattleBrothers\bb-testing\runs\20261231-205149\screenshots\crash.png
+== Run took 27 s ==
+== Script errors (3, 3 distinct) ==
+-- Errors in mod_modular_vanilla (1 distinct) --
+[20:52:14] Core: Script Stacktrace:
+    Function: unknown -> NATIVE : -1
+    Function: MV_onWorldEntitySpawned -> scripts/scenarios/world/rf_old_swordmaster_scenario.nut : 221
+    Function: worldEntitySpawnedCallback -> mod_modular_vanilla/hooks/native/World.nut : 3
+-- Errors elsewhere (2 distinct) --
+[20:52:14] Core: A critical exception occured.
+[20:52:14] Core: Modules & Application Stacktrace:
+== Test runner (10 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=2 menu=0 world=2 tactical=0
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2e::G5-3 a harbor that lives (control)
+[BBTEST] FACT G5-3: living harbor, no crash, origin scenario.rf_old_swordmaster
+[BBTEST] PASS review_b2e::G5-3 a harbor that lives (control)
+[BBTEST] RUN review_b2e::G5-3 a harbor that dies at once
+[BBTEST] FACT G5-3: harbor spawned and dead, waiting for the event
+== Screenshots (1) ==
+D:\Modding\BattleBrothers\bb-testing\runs\20261231-205149\screenshots\crash.png
+== Not finished: crashed ==
+Running test: review_b2e::G5-3 a harbor that dies at once
+Popup (closed): Error: A critical exception occured. See the logfile for more details.
+    
+    The program will now terminate.
+    
+    Stacktrace:
+    + Function: unknown() - File: NATIVE:-1
+    + Function: MV_onWorldEntitySpawned() - File: scripts/scenarios/world/rf_old_swordmaster_scenario.nut:221
+    + Function: worldEntitySpawnedCallback() - File: mod_modular_vanilla/hooks/native/World.nut:3
+Last log rows:
+    [20:52:12] debug SQ: contract added: Drive Off Nomads
+    [20:52:12] debug SQ: contract added: Escort Caravan
+    [20:52:12] info SQ: [BBTEST] WORLD_READY
+    [20:52:12] info SQ: [BBTEST] PHASE world
+    [20:52:12] info SQ: [BBTEST] RUN review_b2e::G5-3 a harbor that lives (control)
+    [20:52:12] debug Resource: Unloading: music/title.ogg
+    [20:52:12] debug SQ: contract added: Return Stolen Item
+    [20:52:13] info SQ: [BBTEST] FACT G5-3: living harbor, no crash, origin scenario.rf_old_swordmaster
+    [20:52:13] debug SQ: contract added: Find Location
+    [20:52:13] info SQ: [BBTEST] PASS review_b2e::G5-3 a harbor that lives (control)
+    [20:52:13] info SQ: [BBTEST] RUN review_b2e::G5-3 a harbor that dies at once
+    [20:52:13] info SQ: [BBTEST] FACT G5-3: harbor spawned and dead, waiting for the event
+    [20:52:14] critical Core: A critical exception occured.
+    [20:52:14] critical Core: Modules & Application Stacktrace:
+    [20:52:14] critical Core: Script Stacktrace:
+== RESULT: NOT FINISHED (crashed after reaching the main menu) ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

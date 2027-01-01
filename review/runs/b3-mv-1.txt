@@ -1,0 +1,95 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... STARTING_COMBAT
+   ... RUN
+   ... BENCH
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... BENCH
+   ... PASS
+   ... RESTARTING_COMBAT
+   ... COMBAT_ENDED
+   ... STARTING_COMBAT
+   ... DONE
+== Run took 47 s ==
+== Script errors (0, 0 distinct) ==
+== Test runner (50 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=4 menu=0 world=0 tactical=4
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE tactical
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_b3::b3 bench actives
+[BBTEST] BENCH 0.447409 update with 12 actives, masteries false
+[BBTEST] BENCH 0.449982 update with 12 actives, masteries false
+[BBTEST] BENCH 0.454144 update with 12 actives, masteries false
+[BBTEST] BENCH 0.459975 update with 12 actives, masteries true
+[BBTEST] BENCH 0.450457 update with 12 actives, masteries true
+[BBTEST] BENCH 0.451498 update with 12 actives, masteries true
+[BBTEST] FACT b3 number of skills 28
+[BBTEST] PASS review_b3::b3 bench actives
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_b3::b3 crossbow
+[BBTEST] PASS review_b3::b3 crossbow
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_b3::b3 snapshot
+[BBTEST] FACT b3 before: melee defense 4, initiative 101, skills 21
+[BBTEST] FACT b3 inside the snapshot preview: melee defense 4, initiative 1
+[BBTEST] FACT b3 after the snapshot preview: melee defense 4, initiative 101, removing skill is garbage false
+[BBTEST] FACT b3 after the next update: melee defense 4, initiative 101, removing skill is there true
+[BBTEST] FACT b3 after today's preview: melee defense 4, initiative 101
+[BBTEST] FACT b3 after the next update: removing skill is there false
+[BBTEST] BENCH 0.191269 second preview update
+[BBTEST] BENCH 0.090553 snapshot and restore
+[BBTEST] BENCH 0.185448 second preview update
+[BBTEST] BENCH 0.087570 snapshot and restore
+[BBTEST] BENCH 0.188728 second preview update
+[BBTEST] BENCH 0.090233 snapshot and restore
+[BBTEST] FACT b3 snapshot: 19 skills, 40 tables, 1500 fields
+[BBTEST] PASS review_b3::b3 snapshot
+[BBTEST] RESTARTING_COMBAT
+[BBTEST] COMBAT_ENDED
+[BBTEST] STARTING_COMBAT
+[BBTEST] COMBAT_READY map=709782207
+[BBTEST] RUN review_b3::b3 preview without swap
+[BBTEST] FACT b3 preview, today: calls to the UI [updateCostsPreview], cost seen by the UI's query [1], preview AP 5, cost afterwards 4
+[BBTEST] FACT b3 preview, proposal: calls to the UI [updateCostsPreview], cost seen by the UI's query [1], preview AP 8, cost afterwards 4
+[BBTEST] PASS review_b3::b3 preview without swap
+[BBTEST] DONE pass=4 fail=0
+== Timing (12) ==
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4474 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4500 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries false: 0.4541 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4600 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4505 ms/iteration (no baseline)
+mod_modular_vanilla::update with 12 actives, masteries true: 0.4515 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.1913 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.0906 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.1854 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.0876 ms/iteration (no baseline)
+mod_modular_vanilla::second preview update: 0.1887 ms/iteration (no baseline)
+mod_modular_vanilla::snapshot and restore: 0.0902 ms/iteration (no baseline)
+== RESULT: OK pass=4 fail=0 errors=0 ==
+== Restoring mods and savegames of the run ==
+   restored 16 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)

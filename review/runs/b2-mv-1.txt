@@ -1,0 +1,86 @@
+== Isolating: mod_modular_vanilla + mod_msu + mod_modern_hooks ==
+   mod_msu from development (22679bd fix: keybind tooltip for VeryFastWorldSpeed showing 3x instead of 4x, cached)
+   mod_modern_hooks from main (4557ad8 fix: typo in warn string for bb class not being processed, cached)
+== Framework: Modern Hooks ==
+== Staged 2 test file(s) from D:\Modding\BattleBrothers\reviews\mod_modular_vanilla\src\mod_modular_vanilla ==
+== Building mod_test_runner ==
+== Mods in data: mod_modern_hooks.zip, mod_modular_vanilla.zip, mod_msu.zip, mod_test_runner.zip ==
+== Backed up 17 savegame file(s) ==
+== Game started, waiting up to 550 s ==
+   ... STARTING_CAMPAIGN
+   ... RUN
+   ... COMBAT_READY
+   ... COMBAT_ENDED
+   ... PASS
+   ... RUN
+   ! the game shows an error popup: Error: A critical exception occured. See the logfile for more details.
+   screenshot: D:\Modding\BattleBrothers\bb-testing\runs\20261231-203205\screenshots\crash.png
+== Run took 33 s ==
+== Script errors (3, 3 distinct) ==
+-- Errors in mod_modular_vanilla (1 distinct) --
+[20:32:36] Core: Script Stacktrace:
+    Function: unknown -> NATIVE : -1
+    Function: -> test_runner_tests/review_b2.nut : 447
+    Function: worldEntitySpawnedCallback -> mod_modular_vanilla/hooks/native/World.nut : 3
+-- Errors elsewhere (2 distinct) --
+[20:32:36] Core: A critical exception occured.
+[20:32:36] Core: Modules & Application Stacktrace:
+== Test runner (26 lines) ==
+[BBTEST] MENU_READY
+[BBTEST] START tests=20 menu=1 world=6 tactical=13
+[BBTEST] PHASE menu
+[BBTEST] RUN review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] FACT G5-11: categories afterwards: Sword, One-Handed
+[BBTEST] PASS review_b2::G5-11 own categories of a named weapon (MV only)
+[BBTEST] STARTING_CAMPAIGN
+[BBTEST] WORLD_READY
+[BBTEST] PHASE world
+[BBTEST] RUN review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] FACT A5-2: calls: first visit with an event 0, second visit 1, with a contract callback 0
+[BBTEST] PASS review_b2::A5-2 entering a location for the first time (MV only)
+[BBTEST] RUN review_b2::A5-4 a trait that is listed twice
+[BBTEST] FACT A5-4: errors 1, the index 'getActor' does not exist
+[BBTEST] NOTE A5-4: after 5 bros
+[BBTEST] PASS review_b2::A5-4 a trait that is listed twice
+[BBTEST] RUN review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] COMBAT_READY map=1334592641
+[BBTEST] COMBAT_ENDED
+[BBTEST] FACT A5-6: onCombatFinished 1, events that ran 0
+[BBTEST] NOTE A5-6: MV_onWorldEntitySpawned calls 0
+[BBTEST] PASS review_b2::A5-6 events scheduled when a battle is over
+[BBTEST] RUN review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] FACT G5-2: order when a settlement is entered: event updateSituations updateRoster updateShop
+[BBTEST] PASS review_b2::G5-2 entering a settlement (MV only)
+[BBTEST] RUN review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+== Screenshots (1) ==
+D:\Modding\BattleBrothers\bb-testing\runs\20261231-203205\screenshots\crash.png
+== Not finished: crashed ==
+Running test: review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+Popup (closed): Error: A critical exception occured. See the logfile for more details.
+    
+    The program will now terminate.
+    
+    Stacktrace:
+    + Function: unknown() - File: NATIVE:-1
+    + Function: <Unknown>() - File: test_runner_tests/review_b2.nut:447
+    + Function: worldEntitySpawnedCallback() - File: mod_modular_vanilla/hooks/native/World.nut:3
+Last log rows:
+    [20:32:31] debug Resource: Unloading: music/worldmap_02.ogg
+    [20:32:32] info SQ: [BBTEST] COMBAT_ENDED
+    [20:32:32] debug SQ: contract added: Escort Caravan
+    [20:32:32] debug SQ: contract added: Armed Courier
+    [20:32:33] debug SQ: contract added: Return Item
+    [20:32:36] info SQ: [BBTEST] FACT A5-6: onCombatFinished 1, events that ran 0
+    [20:32:36] info SQ: [BBTEST] NOTE A5-6: MV_onWorldEntitySpawned calls 0
+    [20:32:36] info SQ: [BBTEST] PASS review_b2::A5-6 events scheduled when a battle is over
+    [20:32:36] info SQ: [BBTEST] RUN review_b2::G5-2 entering a settlement (MV only)
+    [20:32:36] info SQ: [BBTEST] FACT G5-2: order when a settlement is entered: event updateSituations updateRoster updateShop
+    [20:32:36] info SQ: [BBTEST] PASS review_b2::G5-2 entering a settlement (MV only)
+    [20:32:36] info SQ: [BBTEST] RUN review_b2::G5-3 an entity that dies right after it is spawned (MV only)
+    [20:32:36] critical Core: A critical exception occured.
+    [20:32:36] critical Core: Modules & Application Stacktrace:
+    [20:32:36] critical Core: Script Stacktrace:
+== RESULT: NOT FINISHED (crashed after reaching the main menu) ==
+== Restoring mods and savegames of the run ==
+   restored 20 mod(s)
+   restored 17 savegame file(s), removed 0 new savegame(s)
